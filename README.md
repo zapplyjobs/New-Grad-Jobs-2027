@@ -509,10 +509,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Teledyne** | Manufacturing Technician (Temporary) | Chatsworth, CA | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-flir-flircareers-REQ37814?s=gh-new-grad-jobs-2027) |
-| **Brown & Brown Insurance** | Benefits Account Coordinator | Tallahassee, FL, USA | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003259?s=gh-new-grad-jobs-2027) |
+| **Teledyne** | Manufacturing Technician (Temporary) | Chatsworth, CA | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-flir-flircareers-REQ37814?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Benefits Account Coordinator | Tallahassee, FL, USA | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003259?s=gh-new-grad-jobs-2027) |
 | **The Travelers Companies** | Claim Operations Specialist | OH - Independence | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-travelers-external-R-53870?s=gh-new-grad-jobs-2027) |
-| **Caterpillar** | Energy Services Account Manager | Kennett Square, PA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000401121?s=gh-new-grad-jobs-2027) |
+| **Caterpillar** | Energy Services Account Manager | Kennett Square, PA | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000401121?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Certified Pharmacy Technician Clinic | Murfreesboro, TN | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-31317?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Certified Pharmacy Technician | Nashville, TN | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-29548?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Pharmacy Technician | Murfreesboro, TN | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-25453?s=gh-new-grad-jobs-2027) |
@@ -620,18 +620,18 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tyson Foods** | Chopper Opr PR05 (1st Shift) Chick N Quick, Rogers - AR | Chick-N-Quick Plant - Rogers,... | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0499013?s=gh-new-grad-jobs-2027) |
-| **Tyson Foods** | Cobb- Laying House Worker | Grand Meadow Farms - Spavinaw,... | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0498896?s=gh-new-grad-jobs-2027) |
-| **Wells Fargo** | Teller Part Time Dickenson | DICKINSON, ND | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-586084?s=gh-new-grad-jobs-2027) |
-| **Wells Fargo** | Teller Part Time Dauphin Street | MOBILE, AL | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-582853?s=gh-new-grad-jobs-2027) |
-| **Wells Fargo** | Roving Personal Banker for Downtown / Inner Loop | HOUSTON, TX | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588925?s=gh-new-grad-jobs-2027) |
-| **Apple** | US - Specialist | United States | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
-| **Entegris** | Manufacturing Operator, Fri-Sun, 6 pm to 6:30 am | Billerica, MA | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-entegris-entegriscareers-REQ-15697?s=gh-new-grad-jobs-2027) |
-| **Brown & Brown Insurance** | Summer 2027 Intern | Sandy Springs ("Atlanta"), GA, USA | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003354?s=gh-new-grad-jobs-2027) |
-| **Elevance Health** | Business Change Manager - Third Party Risk & GRC | 5 Locations | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR206742?s=gh-new-grad-jobs-2027) |
-| **SpaceX** | AI Deployment Manager | San Francisco, CA | 34m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8946031002?s=gh-new-grad-jobs-2027) |
+| **Tyson Foods** | Chopper Opr PR05 (1st Shift) Chick N Quick, Rogers - AR | Chick-N-Quick Plant - Rogers,... | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0499013?s=gh-new-grad-jobs-2027) |
+| **Tyson Foods** | Cobb- Laying House Worker | Grand Meadow Farms - Spavinaw,... | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0498896?s=gh-new-grad-jobs-2027) |
+| **Wells Fargo** | Teller Part Time Dickenson | DICKINSON, ND | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-586084?s=gh-new-grad-jobs-2027) |
+| **Wells Fargo** | Teller Part Time Dauphin Street | MOBILE, AL | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-582853?s=gh-new-grad-jobs-2027) |
+| **Wells Fargo** | Roving Personal Banker for Downtown / Inner Loop | HOUSTON, TX | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588925?s=gh-new-grad-jobs-2027) |
+| **Apple** | US - Specialist | United States | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
+| **Entegris** | Manufacturing Operator, Fri-Sun, 6 pm to 6:30 am | Billerica, MA | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-entegris-entegriscareers-REQ-15697?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Summer 2027 Intern | Sandy Springs ("Atlanta"), GA, USA | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003354?s=gh-new-grad-jobs-2027) |
+| **Elevance Health** | Business Change Manager - Third Party Risk & GRC | 5 Locations | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR206742?s=gh-new-grad-jobs-2027) |
+| **SpaceX** | AI Deployment Manager | San Francisco, CA | 39m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8946031002?s=gh-new-grad-jobs-2027) |
 | **ASML** | Optical Fabrication Tech CWW Front End Days | Wilton, CT, USA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359055?s=gh-new-grad-jobs-2027) |
-| **Caterpillar** | Strategy Consultant | Lafayette Indiana | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000406593?s=gh-new-grad-jobs-2027) |
+| **Caterpillar** | Strategy Consultant | Lafayette Indiana | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000406593?s=gh-new-grad-jobs-2027) |
 | **Kohl's** | Early Talent - 2027 - D57 PA Northeast - Store Leadership Trainee | Royersford, Pennsylvania | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508891?s=gh-new-grad-jobs-2027) |
 | **Kohl's** | Early Talent - 2027 - D63 San Francisco Bay- Store Leadership Trainee | Redwood City, California | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508936?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Registered Nurse NICU | Nashville, TN | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-31661?s=gh-new-grad-jobs-2027) |
@@ -652,7 +652,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Humana** | Medical Assistant | Jacksonville, Florida | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-humana-R-426970?s=gh-new-grad-jobs-2027) |
 | **Humana** | Home Health Medical Social Worker-Per Diem | Chattanooga, Tennessee | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-humana-R-438085?s=gh-new-grad-jobs-2027) |
 | **Humana** | Medical Assistant | Fort Worth, Texas | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-humana-R-437862?s=gh-new-grad-jobs-2027) |
-| **Veolia Environnement SA** | Heavy Equipment Operator (Union) - Second Shift | Menomonee Falls, WI | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164136049?s=gh-new-grad-jobs-2027) |
+| **Veolia Environnement SA** | Heavy Equipment Operator (Union) - Second Shift | Menomonee Falls, WI | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164136049?s=gh-new-grad-jobs-2027) |
 | **Veolia Environnement SA** | Union Utility Laborer - Second Shift | Menomonee Falls, WI | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164135859?s=gh-new-grad-jobs-2027) |
 | **ASM Global** | Dishwasher/Lavaplatos | Ball Arena - Colorado | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asmglobal-careers-R100126768?s=gh-new-grad-jobs-2027) |
 | **Menasha Corporation** | Production Scheduler | West Jefferson, Ohio | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16958?s=gh-new-grad-jobs-2027) |
