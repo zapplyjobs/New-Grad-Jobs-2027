@@ -16,9 +16,9 @@
 <p align="center">🚀 New grad, intern/co-op, and adjacent early-career roles across tech, finance, healthcare, and more, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/New%20Grad%20Jobs-16500-3FB950?style=flat&logo=briefcase" height="30" alt="New Grad Jobs">
-  <img src="https://img.shields.io/badge/Business%20%26%20Operations-2566-2F81F7?style=flat&logo=briefcase" height="30" alt="Business & Operations">
-  <img src="https://img.shields.io/badge/Companies-876-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/New%20Grad%20Jobs-16424-3FB950?style=flat&logo=briefcase" height="30" alt="New Grad Jobs">
+  <img src="https://img.shields.io/badge/Business%20%26%20Operations-2562-2F81F7?style=flat&logo=briefcase" height="30" alt="Business & Operations">
+  <img src="https://img.shields.io/badge/Companies-875-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,11 +65,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **GlobalFoundries** | Design Application Engineer (2027 New College Grad) | USA - California - Santa Clara | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604190?s=gh-new-grad-jobs-2027) |
+| **Rockwell Automation** | Co-op, Embedded Software Engineer (Jun - Dec 2027) | United States of America... | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-3473?s=gh-new-grad-jobs-2027) |
+| **GlobalFoundries** | Design Application Engineer (2027 New College Grad) | USA - California - Santa Clara | 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604190?s=gh-new-grad-jobs-2027) |
 | **Parsons** | Junior Software Developer - TS/SCI | VA, Herndon, R182648 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R182648?s=gh-new-grad-jobs-2027) |
-| **Rockwell Automation** | Co-op, Embedded Software Engineer (Jun - Dec 2027) | United States of America... | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-3473?s=gh-new-grad-jobs-2027) |
 | **Parsons** | Software Engineer Co-Op - TS/SCI | VA, Centreville, R187147 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R187147?s=gh-new-grad-jobs-2027) |
-| **Chamberlain Group** | Associate Product Manager (Hybrid - Oak Brook, IL) | Oak Brook, IL | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-chamberlain-chamberlain-group-JR31753?s=gh-new-grad-jobs-2027) |
 | **Zoom** | Product Manager, Zoom Phone | San Jose | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zoom-zoom-R19794?s=gh-new-grad-jobs-2027) |
 | **Trace3** | DevOps | United States | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-trace3-596239?s=gh-new-grad-jobs-2027) |
 | **D. E. Shaw** | Product Manager — AI Vendor Tools | New York | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/deshaw-5910?s=gh-new-grad-jobs-2027) |
@@ -165,6 +164,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CVS Health** | Innovation & Technology Internship-Software Engineering:Platform & Applications-Summer2027 Undergrad | AZ Scottsdale | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1081193?s=gh-new-grad-jobs-2027) |
 | **ABB** | Technical Product Manager – Instrument Transformers & Sensors: | Remote, North Carolina, United... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054060?s=gh-new-grad-jobs-2027) |
 | **ABB** | Technical Product Manager – Outdoor Breakers & Reclosers | Remote, North Carolina, United... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054061?s=gh-new-grad-jobs-2027) |
+| **Podium** | Software Engineering Intern | Lehi, Utah | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-podium81-8396524?s=gh-new-grad-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -323,7 +323,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Monolithic Power Systems** | Security Analyst Intern | San Jose, CA | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-monolithicpower-mps-careers-R-982?s=gh-new-grad-jobs-2027) |
 | **Expedia Group** | Security Engineering Intern - 2027 - Seattle | Washington - Seattle | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-expedia-private-R-110310?s=gh-new-grad-jobs-2027) |
 | **Vanguard** | College to Corporate IT Internship-Risk & Security Engineer (PA) | Malvern, PA | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vanguard-vanguard-external-182784?s=gh-new-grad-jobs-2027) |
-| **Nissan** | Cyber Security Intern - Summer 2027 - Smyrna, TN | Smyrna, Tennessee - United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-alliance-nissanjobs-R00214879?s=gh-new-grad-jobs-2027) |
 | **HP Inc** | Software Product Security Intern - HP IQ | San Francisco, California,... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-UNI4810?s=gh-new-grad-jobs-2027) |
 | **LLNL** | Cybersecurity Graduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027 | Livermore, CA | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990016610101?s=gh-new-grad-jobs-2027) |
 | **Figma** | PhD Intern, Security Engineer (2027) | San Francisco, CA • New York, NY | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-figma-6238015004?s=gh-new-grad-jobs-2027) |
@@ -359,9 +358,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **GlobalFoundries** | Systems Engineer (2027 New College Graduate) | USA - Texas - Richardson | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604084?s=gh-new-grad-jobs-2027) |
+| **Rockwell Automation** | Intern, Electrical Engineering | Chelmsford, Massachusetts,... | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-8341?s=gh-new-grad-jobs-2027) |
+| **GlobalFoundries** | Systems Engineer (2027 New College Graduate) | USA - Texas - Richardson | 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604084?s=gh-new-grad-jobs-2027) |
 | **Parsons** | Junior Digital Signal Processing Engineer - TS/SCI | VA, Herndon, R182652 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R182652?s=gh-new-grad-jobs-2027) |
-| **Rockwell Automation** | Intern, Electrical Engineering | Chelmsford, Massachusetts,... | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-8341?s=gh-new-grad-jobs-2027) |
 | **Parsons** | Structural Engineering Intern - Summer 2027 | SC, Columbia, R185689 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R185689?s=gh-new-grad-jobs-2027) |
 | **Parsons** | Structural Engineering Intern - Summer 2027 | GA, Sandy Springs, R185639 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R185639?s=gh-new-grad-jobs-2027) |
 | **Impulse Space** | Manufacturing Engineering Intern (Summer 2027) | Redondo Beach, California | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/pinpoint-impulsespace-565879?s=gh-new-grad-jobs-2027) |
@@ -470,8 +469,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **HPE (University)** | Federal System Integrator Account Manager | All, California, United States... | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218503?s=gh-new-grad-jobs-2027) |
-| **Eaton** | Maintenance & Facilities Coordinator | Euclid, Ohio, USA, 44117 | 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-eaton-687236872808?s=gh-new-grad-jobs-2027) |
+| **HPE (University)** | Federal System Integrator Account Manager | All, California, United States... | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218503?s=gh-new-grad-jobs-2027) |
+| **Eaton** | Maintenance & Facilities Coordinator | Euclid, Ohio, USA, 44117 | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-eaton-687236872808?s=gh-new-grad-jobs-2027) |
 | **Carrier Global** | Commercial HVAC Service Account Manager - Salt Lake City UT | CAU03: CCS-Salt Lake City, 3759... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-carrier-jobs-30213925?s=gh-new-grad-jobs-2027) |
 | **Parsons** | Furniture Technician - TS/SCI required | VA, Springfield, R184405 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R184405?s=gh-new-grad-jobs-2027) |
 | **Parsons** | SCA - Data Systems Technician, FAA | TX (Field Location), R179317 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R179317?s=gh-new-grad-jobs-2027) |
@@ -516,6 +515,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Red Hat** | Sales Account Manager 3 | US, CT | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-redhat-jobs-R-060431?s=gh-new-grad-jobs-2027) |
 | **Wells Fargo** | Merchant Call Center Sales Associate | TEMPE, AZ | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-590947?s=gh-new-grad-jobs-2027) |
 | **SpaceX** | Data Center Hardware Technician | Starbase, TX | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8973672002?s=gh-new-grad-jobs-2027) |
+| **Insulet Corporation** | Associate Manufacturing Technician (Weekday Shift - Onsite) | Massachusetts | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19435?s=gh-new-grad-jobs-2027) |
+| **Insulet Corporation** | Maintenance Technician (Onsite - Irvine) | California | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19449?s=gh-new-grad-jobs-2027) |
 | **Zebra** | Inside Business Development Representative (Onsite Chicago) | Chicago, Illinois | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR104167?s=gh-new-grad-jobs-2027) |
 | **Air Liquide** | I&E Technician | Bay City, TX - FM 3057 | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-airliquidehr-airliquideexternalcareer-R10079226?s=gh-new-grad-jobs-2027) |
 | **Air Liquide** | TGCM Operations Technician 5 | Richardson, TX - Renner Rd -... | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-airliquidehr-airliquideexternalcareer-R10103608?s=gh-new-grad-jobs-2027) |
@@ -537,8 +538,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Home Depot** | Mobile Service Technician - Fort Worth, TX (North) | TEXAS - VIRTUAL - TX01 | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-homedepot-careerdepot-Req200687?s=gh-new-grad-jobs-2027) |
 | **Home Depot** | Mobile Service Technician - Fort Worth, TX (South) | TEXAS - VIRTUAL - TX01 | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-homedepot-careerdepot-Req200632?s=gh-new-grad-jobs-2027) |
 | **Salesforce** | Business Development Associate, Early Career | Illinois - Chicago | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR347430?s=gh-new-grad-jobs-2027) |
-| **Insulet Corporation** | Associate Manufacturing Technician (Weekday Shift - Onsite) | Massachusetts | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19435?s=gh-new-grad-jobs-2027) |
-| **Insulet Corporation** | Maintenance Technician (Onsite - Irvine) | California | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19449?s=gh-new-grad-jobs-2027) |
 | **GlobalFoundries** | Logistics Technician | USA - New York - Malta | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2606161?s=gh-new-grad-jobs-2027) |
 | **Caterpillar** | Logistics Coordinator (2nd Shift) | Brooklyn Park, Minnesota | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000403915?s=gh-new-grad-jobs-2027) |
 | **Astreya** | AV Technician I | San Francisco, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astreya-life-at-astreya-opportunities-R0018276?s=gh-new-grad-jobs-2027) |
@@ -581,26 +580,26 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Copart** | Inventory Specialist | Baltimore, MD | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-copart-copart-JR113107?s=gh-new-grad-jobs-2027) |
-| **Apple** | US - Specialist | United States | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
-| **ABB** | Plastic Case Production Operator-2nd Shift | Pinetops, North Carolina,... | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00055621?s=gh-new-grad-jobs-2027) |
-| **ABB** | Finance Systems Intern- Summer 2027 | Fort Smith, Arkansas, United... | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054095?s=gh-new-grad-jobs-2027) |
-| **ABB** | Project Manager, Automotive Robotics | USA, MI, Auburn Hills | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051804?s=gh-new-grad-jobs-2027) |
-| **DriveTime** | Sales & Operations Advisor | 4601 Saint Barnabas Rd Temple... | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-drivetime-drivetime-R16808?s=gh-new-grad-jobs-2027) |
-| **AstraZeneca** | Medical Science Liaison (Renal) - Georgia | Atlanta - GA | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-264833?s=gh-new-grad-jobs-2027) |
-| **AstraZeneca** | Precision Medicine Liaison - Georgia | Atlanta - GA | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-265878?s=gh-new-grad-jobs-2027) |
-| **S&P Global** | Sales Specialist- Pricing Valuations and Reference Data | New York, NY | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-spgi-spgi-careers-333048?s=gh-new-grad-jobs-2027) |
-| **Live Nation** | Hawker (Satellite Bar Attendant) | Waukee, IA, USA | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94666?s=gh-new-grad-jobs-2027) |
-| **Live Nation** | Barback - Vibrant Music Hall | Waukee, IA, USA | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94664?s=gh-new-grad-jobs-2027) |
-| **Live Nation** | Bartender - Vibrant Music Hall | Waukee, IA, USA | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94663?s=gh-new-grad-jobs-2027) |
-| **Citi** | Part- Time Universal Banker, San Jose Camden Branch | San Jose California United States | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-citi-2-261014389?s=gh-new-grad-jobs-2027) |
-| **Citi** | Personal Banker SAFE Act, Elmhurst Branch | Elmhurst New York United States | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-citi-2-261013615?s=gh-new-grad-jobs-2027) |
-| **Citi** | Part-Time Universal Banker (20 Hours), Forest Hills Branch | Forest Hills New York United States | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-citi-2-261012081?s=gh-new-grad-jobs-2027) |
-| **Shield AI** | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA, US | 43m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-shield-bffebf59-65b7-4f4f-805e-a9cdf0d2b252?s=gh-new-grad-jobs-2027) |
-| **BMO** | SAMU Credit Support Specialist | Chicago, IL, USA | 43m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bmo-external-R260030212?s=gh-new-grad-jobs-2027) |
-| **Raymond James Financial** | Internal Trust Consultant - Raymond James Trust | Saint Petersburg, Florida -... | 53m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-raymondjames-raymondjamescareers-R-0014111?s=gh-new-grad-jobs-2027) |
-| **Gilead Sciences** | Associate Scientist, Pharmacokinetic (PK) Bioanalysis | United States - California -... | 53m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gilead-gileadcareers-R0057005?s=gh-new-grad-jobs-2027) |
-| **Guidehouse** | Internal Controls/ERM Consultant | VA, Arlington | 53m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-guidehouse-external-45946?s=gh-new-grad-jobs-2027) |
+| **S&P Global** | Sales Specialist- Pricing Valuations and Reference Data | New York, NY | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-spgi-spgi-careers-333048?s=gh-new-grad-jobs-2027) |
+| **Live Nation** | Hawker (Satellite Bar Attendant) | Waukee, IA, USA | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94666?s=gh-new-grad-jobs-2027) |
+| **Live Nation** | Barback - Vibrant Music Hall | Waukee, IA, USA | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94664?s=gh-new-grad-jobs-2027) |
+| **Live Nation** | Bartender - Vibrant Music Hall | Waukee, IA, USA | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94663?s=gh-new-grad-jobs-2027) |
+| **Copart** | Inventory Specialist | Baltimore, MD | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-copart-copart-JR113107?s=gh-new-grad-jobs-2027) |
+| **Apple** | US - Specialist | United States | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
+| **ABB** | Plastic Case Production Operator-2nd Shift | Pinetops, North Carolina,... | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00055621?s=gh-new-grad-jobs-2027) |
+| **ABB** | Finance Systems Intern- Summer 2027 | Fort Smith, Arkansas, United... | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054095?s=gh-new-grad-jobs-2027) |
+| **ABB** | Project Manager, Automotive Robotics | USA, MI, Auburn Hills | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051804?s=gh-new-grad-jobs-2027) |
+| **DriveTime** | Sales & Operations Advisor | 4601 Saint Barnabas Rd Temple... | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-drivetime-drivetime-R16808?s=gh-new-grad-jobs-2027) |
+| **AstraZeneca** | Medical Science Liaison (Renal) - Georgia | Atlanta - GA | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-264833?s=gh-new-grad-jobs-2027) |
+| **AstraZeneca** | Precision Medicine Liaison - Georgia | Atlanta - GA | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-265878?s=gh-new-grad-jobs-2027) |
+| **Citi** | Part- Time Universal Banker, San Jose Camden Branch | San Jose California United States | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-citi-2-261014389?s=gh-new-grad-jobs-2027) |
+| **Citi** | Personal Banker SAFE Act, Elmhurst Branch | Elmhurst New York United States | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-citi-2-261013615?s=gh-new-grad-jobs-2027) |
+| **Citi** | Part-Time Universal Banker (20 Hours), Forest Hills Branch | Forest Hills New York United States | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-citi-2-261012081?s=gh-new-grad-jobs-2027) |
+| **Shield AI** | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA, US | 49m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-shield-bffebf59-65b7-4f4f-805e-a9cdf0d2b252?s=gh-new-grad-jobs-2027) |
+| **BMO** | SAMU Credit Support Specialist | Chicago, IL, USA | 49m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bmo-external-R260030212?s=gh-new-grad-jobs-2027) |
+| **Raymond James Financial** | Internal Trust Consultant - Raymond James Trust | Saint Petersburg, Florida -... | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-raymondjames-raymondjamescareers-R-0014111?s=gh-new-grad-jobs-2027) |
+| **Gilead Sciences** | Associate Scientist, Pharmacokinetic (PK) Bioanalysis | United States - California -... | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gilead-gileadcareers-R0057005?s=gh-new-grad-jobs-2027) |
+| **Guidehouse** | Internal Controls/ERM Consultant | VA, Arlington | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-guidehouse-external-45946?s=gh-new-grad-jobs-2027) |
 | **TD Bank** | Assistant Store Manager/Evesboro (Marlton) | Marlton, New Jersey | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-td-td-bank-careers-R_1502151?s=gh-new-grad-jobs-2027) |
 | **Teledyne** | Operations Controller | Huntsville, AL | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-flir-flircareers-REQ38554?s=gh-new-grad-jobs-2027) |
 | **Teledyne** | Operations Controller | Huntsville, AL | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-flir-flircareers-REQ38553?s=gh-new-grad-jobs-2027) |
@@ -627,13 +626,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Wells Fargo** | Teller Seventh Avenue | MIAMI, FL | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-585154?s=gh-new-grad-jobs-2027) |
 | **Cigna** | Warehouse Assistant - CBA - ExpressScripts - Onsite | Florence, NJ | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cigna-cignacareers-26008799?s=gh-new-grad-jobs-2027) |
 | **Campbell Soup Company** | Distribution Material Handlers | USA - MA - Bellingham - DSD | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-campbellsoup-externalcareers-globalsite-Req-69811?s=gh-new-grad-jobs-2027) |
-| **JPMorgan Chase** | Relationship Banker - Third Ave and 51st St  - New York, NY | New York, NY, United States | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814466?s=gh-new-grad-jobs-2027) |
 | **General Atomics** | Customer Account Representative | Fort Madison, Iowa | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/brassring-general-atomics-5240331?s=gh-new-grad-jobs-2027) |
+| **JPMorgan Chase** | Relationship Banker - Third Ave and 51st St  - New York, NY | New York, NY, United States | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814466?s=gh-new-grad-jobs-2027) |
 | **Intel** | GPU Compiler Engineering Intern | Oregon Hillsboro | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-new-grad-jobs-2027) |
 | **Neros Technologies** | SMT Material Handler | Torrance, California, United States | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-nerostechnologies-5317271007?s=gh-new-grad-jobs-2027) |
 | **Blackstone** | Real Estate - Executive Assistant | New York | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-blackstone-bx-external-site-46465?s=gh-new-grad-jobs-2027) |
-| **Chamberlain Group** | Program Manager (Hybrid - Oak Brook, IL) | Oak Brook, IL | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-chamberlain-chamberlain-group-JR31444?s=gh-new-grad-jobs-2027) |
-| **Chamberlain Group** | Candidate Engagement Pool | Oak Brook, IL | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-chamberlain-chamberlain-group-JR30435?s=gh-new-grad-jobs-2027) |
 | **Vertex Pharmaceuticals** | Summer 2027 Internship, Biostatistics | Boston, MA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-30725?s=gh-new-grad-jobs-2027) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Strategy & Operations, Corporate Communications | Boston, MA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31402?s=gh-new-grad-jobs-2027) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Tax Department | Boston, MA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31400?s=gh-new-grad-jobs-2027) |
@@ -681,6 +678,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Opendoor** | Compliance Manager, Mortgage | San Francisco, CA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-opendoor-ca8c119c-bc76-495c-a58a-84ce67c369f5?s=gh-new-grad-jobs-2027) |
 | **Opendoor** | Counsel, Commercial | Tempe, AZ | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-opendoor-6071047b-a985-4d1b-b754-6bea7e505d4d?s=gh-new-grad-jobs-2027) |
 | **Foundation Robotics** | Actuator Team Lead | San Francisco, CA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-foundation-robotics-ca19e6d6-d734-43ab-95b3-8583cbec093b?s=gh-new-grad-jobs-2027) |
+| **Foundation Robotics** | Chief Designer | San Francisco, CA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-foundation-robotics-edeef58c-7e79-4293-8849-c0eac78641d5?s=gh-new-grad-jobs-2027) |
+| **Foundation Robotics** | Hardware Team Lead | San Francisco, CA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-foundation-robotics-43cb4b57-ffe3-4e74-86ce-68a7267bcf0d?s=gh-new-grad-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -767,7 +766,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 16500 current opportunities from 876 companies**
+**🎯 16424 current opportunities from 875 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
