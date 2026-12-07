@@ -16,9 +16,9 @@
 <p align="center">🚀 New grad, intern/co-op, and adjacent early-career roles across tech, finance, healthcare, and more, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/New%20Grad%20Jobs-16790-3FB950?style=flat&logo=briefcase" height="30" alt="New Grad Jobs">
-  <img src="https://img.shields.io/badge/Business%20%26%20Operations-2582-2F81F7?style=flat&logo=briefcase" height="30" alt="Business & Operations">
-  <img src="https://img.shields.io/badge/Companies-875-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/New%20Grad%20Jobs-16820-3FB950?style=flat&logo=briefcase" height="30" alt="New Grad Jobs">
+  <img src="https://img.shields.io/badge/Business%20%26%20Operations-2584-2F81F7?style=flat&logo=briefcase" height="30" alt="Business & Operations">
+  <img src="https://img.shields.io/badge/Companies-874-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -86,7 +86,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sedaro** | Software Engineer Intern | Arlington, Virginia | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-sedarotech-97?s=gh-new-grad-jobs-2027) |
 | **Google** | Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start | United States | Date unknown | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/google-123087196289671878?s=gh-new-grad-jobs-2027) |
 | **Google** | Software Engineer, Infrastructure, PhD, Early Career, 2027 Start | United States | Date unknown | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/google-84680705375642310?s=gh-new-grad-jobs-2027) |
-| **Google** | Software Engineer, Systems Research, PhD, Early Career | United States | Date unknown | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/google-76908711519363782?s=gh-new-grad-jobs-2027) |
+| **Google** | Software Engineering Intern, PhD, Summer 2027 | United States | Date unknown | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/google-91436104816698054?s=gh-new-grad-jobs-2027) |
 | **ByteDance** | Software Engineer - Graduate (CIS) - 2027 Start | San Jose, California | Date unknown | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bytedance-7714218114375764277?s=gh-new-grad-jobs-2027) |
 | **ByteDance** | Software Engineer Graduate (Infrastructure Distributed Storage) - 2027 Start | San Jose, California | Date unknown | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bytedance-7714132455716948277?s=gh-new-grad-jobs-2027) |
 | **ByteDance** | Software Engineer - Intern (CIS) - 2027 Start | San Jose, California | Date unknown | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bytedance-7713877957139810613?s=gh-new-grad-jobs-2027) |
@@ -153,9 +153,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Rivian and Volkswagen Group Technologies** | Software Engineering Intern - Vehicle Controls (May/June - December 2027) | Irvine, California | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-rivianvw.tech-45c38077-8bc0-43d2-aae6-e4602a7102d4?s=gh-new-grad-jobs-2027) |
 | **Rivian and Volkswagen Group Technologies** | Software Engineering Intern - Connected Systems (May/June - December 2027) | Irvine, California | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-rivianvw.tech-220a440e-5298-4450-a00d-a4fb6391c1d6?s=gh-new-grad-jobs-2027) |
 | **Micron** | Intern - IT Software Engineer | Boise, Idaho, United States of... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-micron-44853670?s=gh-new-grad-jobs-2027) |
-| **Emerson Electric** | Product Manager | Elyria, OH, United States | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-emerson-electric-26007143?s=gh-new-grad-jobs-2027) |
-| **Vertiv** | Software Engineering Intern (Summer 2027) | Austin, TX, United States | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-vertiv-20290087?s=gh-new-grad-jobs-2027) |
 | **JPMorgan Chase** | Product Manager – Pricing and Profitability -  Associate | Jersey City, NJ, United States | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210812161?s=gh-new-grad-jobs-2027) |
+| **Vertiv** | Software Engineering Intern (Summer 2027) | Austin, TX, United States | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-vertiv-20290087?s=gh-new-grad-jobs-2027) |
+| **Emerson Electric** | Product Manager | Elyria, OH, United States | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-emerson-electric-26007143?s=gh-new-grad-jobs-2027) |
 | **CVS Health** | Innovation & Technology Internship-Software Engineering:Platform & Applications-Summer2027 Undergrad | AZ Scottsdale | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1081193?s=gh-new-grad-jobs-2027) |
 | **Podium** | Software Engineering Intern | Lehi, Utah | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-podium81-8396524?s=gh-new-grad-jobs-2027) |
 | **Rivian and Volkswagen Group Technologies** | Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027) | Irvine, California | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-rivianvw.tech-046d2458-3f89-4745-ab71-1f9936788fd4?s=gh-new-grad-jobs-2027) |
@@ -453,8 +453,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Rocket Lab** | Quality Engineer I | Pasadena, CA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-rocketlab-8221916003?s=gh-new-grad-jobs-2027) |
 | **Samsung Semiconductor** | Intern, AI Storage Systems Engineering | San Jose, California, United States | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8221383003?s=gh-new-grad-jobs-2027) |
 | **Wavetronix** | Electrical Engineer— Entry-Level | Springville, Utah | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/breezy-wavetronix-e8291a28d1b7?s=gh-new-grad-jobs-2027) |
-| **Emerson Electric** | Hardware Engineering Intern - Digital | Austin, TX, United States | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-emerson-electric-26008993?s=gh-new-grad-jobs-2027) |
 | **General Atomics** | Field Avionics Technician | San Angelo, Texas | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/brassring-general-atomics-5238728?s=gh-new-grad-jobs-2027) |
+| **Emerson Electric** | Hardware Engineering Intern - Digital | Austin, TX, United States | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-emerson-electric-26008993?s=gh-new-grad-jobs-2027) |
 | **Texas Instruments** | Systems Engineering Intern -MEMS | Dallas, TX, United States | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-texas-instruments-25016337?s=gh-new-grad-jobs-2027) |
 | **ABB** | Mechanical Engineering Co-op- Summer 2027 | USA, NC, Mebane | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051089?s=gh-new-grad-jobs-2027) |
 | **ABB** | Electrical Engineering Co-op- Summer 2027 | USA, NC, Mebane | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051091?s=gh-new-grad-jobs-2027) |
@@ -476,7 +476,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lucid Motors** | Business Development Manager | Amsterdam, NH | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-lucidmotors-5311719007?s=gh-new-grad-jobs-2027) |
 | **AMD** | Talent Acquisition Executive Interview Scheduler – Contract | Austin, TX, United States | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-107910?s=gh-new-grad-jobs-2027) |
 | **Eaton** | Maintenance & Facilities Coordinator | Euclid, Ohio, USA, 44117 | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-eaton-687236872808?s=gh-new-grad-jobs-2027) |
-| **Cummins** | Machining Technician - 2nd Shift | United States | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-cummins-2436617?s=gh-new-grad-jobs-2027) |
 | **Parsons** | Furniture Technician - TS/SCI required | VA, Springfield, R184405 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R184405?s=gh-new-grad-jobs-2027) |
 | **Salesforce** | Named Account Executive, Higher Education | Virginia - Mclean | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR361786?s=gh-new-grad-jobs-2027) |
 | **Parsons** | SCA - Data Systems Technician, FAA | TX (Field Location), R179317 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R179317?s=gh-new-grad-jobs-2027) |
@@ -565,6 +564,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **GitLab** | Strategic Account Executive, Financial Services - US West | Remote, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-gitlab-8965167002?s=gh-new-grad-jobs-2027) |
 | **John Deere** | Strategic Account Manager | Off-site,New Hampshire,United... | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-johndeere-137484552165?s=gh-new-grad-jobs-2027) |
 | **Veolia Environnement SA** | Environmental Technician | Taylor, TX | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165241907?s=gh-new-grad-jobs-2027) |
+| **Astreya** | AV Technician I | San Francisco, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astreya-life-at-astreya-opportunities-R0018276?s=gh-new-grad-jobs-2027) |
 | **Zebra** | Inside Business Development Representative (Onsite Chicago) | Chicago, Illinois | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR104167?s=gh-new-grad-jobs-2027) |
 | **Salesforce** | Business Development Associate, Early Career | Illinois - Chicago | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR347430?s=gh-new-grad-jobs-2027) |
 | **Salesforce** | Enterprise Account Executive - Apromore & Regrello | New York New York | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR370514?s=gh-new-grad-jobs-2027) |
@@ -582,9 +582,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
-| **Deutsche Bank** | Infrastructure Investment Associate | New York, 875 Third Avenue | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-db-dbwebsite-R0410801?s=gh-new-grad-jobs-2027) |
-| **Philips** | Intern - Service Operations – Bedford, MA – Summer 2027 | Bedford, Massachusetts, United... | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596710?s=gh-new-grad-jobs-2027) |
+| **Apple** | US - Specialist | United States | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
+| **Deutsche Bank** | Infrastructure Investment Associate | New York, 875 Third Avenue | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-db-dbwebsite-R0410801?s=gh-new-grad-jobs-2027) |
+| **Philips** | Intern - Service Operations – Bedford, MA – Summer 2027 | Bedford, Massachusetts, United... | 41m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596710?s=gh-new-grad-jobs-2027) |
 | **Southwest Airlines** | Ramp Agent - CMH | Columbus, OH | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-swa-external-R-2026-74951?s=gh-new-grad-jobs-2027) |
 | **Southwest Airlines** | Ramp Agent - DEN (Part-Time) | Denver, CO | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-swa-external-R-2026-74261?s=gh-new-grad-jobs-2027) |
 | **Southwest Airlines** | Customer & Brand Consultant - HDQ | Dallas, TX | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-swa-external-R-2026-75444?s=gh-new-grad-jobs-2027) |
@@ -602,32 +602,34 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AMD** | Regional Marketing, Analytics Manager | Austin, TX, United States | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-101973?s=gh-new-grad-jobs-2027) |
 | **AMD** | Public Relations Manager, AI Software | Austin, TX, United States | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-101968?s=gh-new-grad-jobs-2027) |
 | **ABB** | Plastic Case Production Operator-2nd Shift | Pinetops, North Carolina,... | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00055621?s=gh-new-grad-jobs-2027) |
-| **Wells Fargo** | Registered Client Associate | WASHINGTON, DC | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588348?s=gh-new-grad-jobs-2027) |
-| **Wells Fargo** | Teller Bilingual Fort Worth Medical Center and MB | FORT WORTH, TX | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-583519?s=gh-new-grad-jobs-2027) |
+| **Wells Fargo** | Registered Client Associate | WASHINGTON, DC | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-588348?s=gh-new-grad-jobs-2027) |
+| **Wells Fargo** | Teller Bilingual Fort Worth Medical Center and MB | FORT WORTH, TX | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-583519?s=gh-new-grad-jobs-2027) |
 | **ABB** | Finance Systems Intern- Summer 2027 | Fort Smith, Arkansas, United... | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054095?s=gh-new-grad-jobs-2027) |
 | **ABB** | Project Manager, Automotive Robotics | USA, MI, Auburn Hills | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051804?s=gh-new-grad-jobs-2027) |
 | **ASM Global** | Suites Administrator | Tampa, FL | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asmglobal-careers-R100126803?s=gh-new-grad-jobs-2027) |
 | **Microsoft** | Research Intern | United States | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200050324?s=gh-new-grad-jobs-2027) |
 | **Intel** | GPU Compiler Engineering Intern | Oregon Hillsboro | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-new-grad-jobs-2027) |
-| **Shield AI** | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA, US | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-shield-bffebf59-65b7-4f4f-805e-a9cdf0d2b252?s=gh-new-grad-jobs-2027) |
+| **Shield AI** | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA, US | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-shield-bffebf59-65b7-4f4f-805e-a9cdf0d2b252?s=gh-new-grad-jobs-2027) |
 | **TD Bank** | Assistant Store Manager/Evesboro (Marlton) | Marlton, New Jersey | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-td-td-bank-careers-R_1502151?s=gh-new-grad-jobs-2027) |
 | **Parsons** | Associate Engineer, Civil/Structural | MA, Boston, R176708 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R176708?s=gh-new-grad-jobs-2027) |
 | **Parsons** | Motor Vehicle Inspector | NJ, Salem, R162167 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R162167?s=gh-new-grad-jobs-2027) |
 | **Parsons** | Drainage Engineer I | FL, Tampa, R182154 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R182154?s=gh-new-grad-jobs-2027) |
 | **Wells Fargo** | Teller Seventh Avenue | MIAMI, FL | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-585154?s=gh-new-grad-jobs-2027) |
 | **Cummins** | Student - School to Work - Manufacturing (Gearing) | Fletcher, NC, United States | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-cummins-2436214?s=gh-new-grad-jobs-2027) |
-| **General Atomics** | Customer Account Representative | Fort Madison, Iowa | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/brassring-general-atomics-5240331?s=gh-new-grad-jobs-2027) |
+| **Cummins** | Student - Mfg (Housing Fabrication Welding and Machining) | Fletcher, NC, United States | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-cummins-2436758?s=gh-new-grad-jobs-2027) |
+| **Cummins** | Student - Mfg  (Housing Fabrication Welding and Machining) - 2nd Shift | Fletcher, NC, United States | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-cummins-2436762?s=gh-new-grad-jobs-2027) |
 | **JPMorgan Chase** | Associate Banker, 30 Hours, Hallandale Beach, FL - Hallandale Beach Blvd Branch (Bilingual... | Hallandale Beach, FL, United States | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210813623?s=gh-new-grad-jobs-2027) |
 | **JPMorgan Chase** | Relationship Banker - Third Ave and 51st St  - New York, NY | New York, NY, United States | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814466?s=gh-new-grad-jobs-2027) |
+| **General Atomics** | Customer Account Representative | Fort Madison, Iowa | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/brassring-general-atomics-5240331?s=gh-new-grad-jobs-2027) |
 | **Kohl's** | Early Talent - 2027 - D63 San Francisco Bay- Store Leadership Trainee | Vallejo, California | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508936?s=gh-new-grad-jobs-2027) |
 | **Neros Technologies** | SMT Material Handler | Torrance, California, United States | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-nerostechnologies-5317271007?s=gh-new-grad-jobs-2027) |
 | **Blackstone** | Real Estate - Executive Assistant | New York | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-blackstone-bx-external-site-46465?s=gh-new-grad-jobs-2027) |
+| **Live Nation** | Hawker (Satellite Bar Attendant) | Waukee, IA, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94666?s=gh-new-grad-jobs-2027) |
+| **Live Nation** | Site Crew | Tinley Park, IL, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94305?s=gh-new-grad-jobs-2027) |
 | **Copart** | Inventory Specialist | Baltimore, MD | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-copart-copart-JR113107?s=gh-new-grad-jobs-2027) |
 | **PNC Financial Services** | Bilingual Spanish Teller | IL - Cicero | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pnc-external-R238414?s=gh-new-grad-jobs-2027) |
 | **BMO** | SAMU Credit Support Specialist | Chicago, IL, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bmo-external-R260030212?s=gh-new-grad-jobs-2027) |
 | **Pfizer** | Gastroenterology Area Business Manager - Great Lakes | United States Indiana | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4965068?s=gh-new-grad-jobs-2027) |
-| **Live Nation** | Hawker (Satellite Bar Attendant) | Waukee, IA, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94666?s=gh-new-grad-jobs-2027) |
-| **Live Nation** | Site Crew | Tinley Park, IL, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94305?s=gh-new-grad-jobs-2027) |
 | **Blackstone** | Blackstone at Northwestern University | New York | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-blackstone-bx-external-site-39046?s=gh-new-grad-jobs-2027) |
 | **Blackstone** | Get to Know Blackstone: Educational Event for Georgetown Students | New York | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-blackstone-bx-external-site-38226?s=gh-new-grad-jobs-2027) |
 | **Raymond James Financial** | Internal Trust Consultant - Raymond James Trust | Saint Petersburg, Florida -... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-raymondjames-raymondjamescareers-R-0014111?s=gh-new-grad-jobs-2027) |
@@ -680,8 +682,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Forterra** | Cable Harness Manufacturer | Clarksburg, MD | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-forterra-6f4be577-609e-43d8-b5ac-fb5e47359f5b?s=gh-new-grad-jobs-2027) |
 | **Lyte** | Buyer & Sourcing Specialist | Sunnyvale, CA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-lyte-868e19d0-4234-4cf0-87f0-e4f5f21d1cfa?s=gh-new-grad-jobs-2027) |
 | **Eridu AI** | General Interest @ Eridu AI | Saratoga, CA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-eridu-ai-fd4ef7b0-09ad-48d9-93f5-93b3ddf717cf?s=gh-new-grad-jobs-2027) |
-| **Opendoor** | Agent Home Sales Advisor | Tempe, AZ | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-opendoor-36fa8b20-16f5-44ce-ad5c-6d0505d236a5?s=gh-new-grad-jobs-2027) |
-| **Opendoor** | Compliance Manager, Mortgage | San Francisco, CA | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-opendoor-ca8c119c-bc76-495c-a58a-84ce67c369f5?s=gh-new-grad-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -768,7 +768,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 16790 current opportunities from 875 companies**
+**🎯 16820 current opportunities from 874 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
