@@ -370,7 +370,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000398223?s=gh-new-grad-jobs-2027) |
+| **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000398223?s=gh-new-grad-jobs-2027) |
 | **Becton Dickinson** | Process Engineer I | USA NY - Glens Falls | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-562103?s=gh-new-grad-jobs-2027) |
 | **Cisco** | Firmware Engineer II (Co-op) - United States | Maynard, Massachusetts, US | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026913?s=gh-new-grad-jobs-2027) |
 | **Base Power** | Electrical Engineering Intern | San Carlos, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-base-power-5b89ac7c-732a-460a-bf28-ed729ee057af?s=gh-new-grad-jobs-2027) |
@@ -592,10 +592,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
-| **Brown & Brown Insurance** | Employee Benefits Producer | Denver, CO, USA | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000002863?s=gh-new-grad-jobs-2027) |
-| **Brown & Brown Insurance** | Associate Producer | Milwaukee, WI, USA | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003835?s=gh-new-grad-jobs-2027) |
-| **Brown & Brown Insurance** | Commercial Insurance Producer | Milwaukee, WI | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003836?s=gh-new-grad-jobs-2027) |
+| **Apple** | US - Specialist | United States | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Employee Benefits Producer | Denver, CO, USA | 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000002863?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Associate Producer | Milwaukee, WI, USA | 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003835?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Commercial Insurance Producer | Milwaukee, WI | 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003836?s=gh-new-grad-jobs-2027) |
 | **GDIT** | Machinist | USA CT Pawcatuck | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233847?s=gh-new-grad-jobs-2027) |
 | **Tyson Foods** | 1st Shift - EMBREX Machine Opr HY05 - River Valley Hatchery | River Valley Hatchery -... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501569?s=gh-new-grad-jobs-2027) |
 | **Tyson Foods** | Cobb - 1st Shift Processing | Wadesboro Hatchery / Transp -... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501765?s=gh-new-grad-jobs-2027) |
@@ -606,11 +606,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Ascension** | Registered Nurse Mother Baby | Nashville, TN | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-24731?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Certified Sterile Processing Tech | Nashville, TN | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-13888?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Registered Nurse Cath Lab | Derby, KS | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-M1022273?s=gh-new-grad-jobs-2027) |
-| **Cloudflare** | Technical Program Manager, Data Center Spares and RMA | Atlanta, GA | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-cloudflare-8384330?s=gh-new-grad-jobs-2027) |
+| **Cloudflare** | Technical Program Manager, Data Center Spares and RMA | Atlanta, GA | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-cloudflare-8384330?s=gh-new-grad-jobs-2027) |
 | **UPS** | Driver Helper | Robertsdale, Alabama | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-69d47609-e3a7-44e6-afac-fb950d8b5343?s=gh-new-grad-jobs-2027) |
 | **UPS** | Driver Helper | Panama City, Florida | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-022be601-2d3e-4a7b-a261-8644267446d5?s=gh-new-grad-jobs-2027) |
 | **Axon** | Executive Assistant | Washington, District of... | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-axon-8228555003?s=gh-new-grad-jobs-2027) |
-| **Olsson** | Survey Party Chief | North Kansas City, MO | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-olsson-5509539008?s=gh-new-grad-jobs-2027) |
+| **Olsson** | Survey Party Chief | North Kansas City, MO | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-olsson-5509539008?s=gh-new-grad-jobs-2027) |
 | **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-new-grad-jobs-2027) |
 | **Stanley Black & Decker** | Engineering Intern, Materials – Summer 2027 | Towson, MD, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-new-grad-jobs-2027) |
 | **Conagra Brands** | Production Specialist ( D Shift: 6pm to 6am) | Darien, Wisconsin | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-conagrabrands-careers-us-Req-040812?s=gh-new-grad-jobs-2027) |
