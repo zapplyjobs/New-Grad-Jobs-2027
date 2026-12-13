@@ -481,8 +481,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **KBR** | Mechanical Technician | Basra, Al Başrah, Iraq | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kbr-kbr-careers-R2132415?s=gh-new-grad-jobs-2027) |
-| **Brown & Brown Insurance** | Commercial Lines Associate Account Manager | Manassas, VA | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000004061?s=gh-new-grad-jobs-2027) |
+| **KBR** | Mechanical Technician | Basra, Al Başrah, Iraq | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kbr-kbr-careers-R2132415?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Commercial Lines Associate Account Manager | Manassas, VA | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000004061?s=gh-new-grad-jobs-2027) |
 | **Allstate** | Licensed Insurance Sales Representative - Central Region (CST) (Remote / Home-Based) | USA - TX | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R38051?s=gh-new-grad-jobs-2027) |
 | **Allstate** | Licensed Insurance Sales Representative - Eastern Region (EST) (Remote / Home-Based) | USA - FL | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R38052?s=gh-new-grad-jobs-2027) |
 | **Allstate** | Licensed Insurance Sales Representative - Western Region (PST/MST) (Remote / Home-Based) | USA - NV | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R38050?s=gh-new-grad-jobs-2027) |
@@ -592,16 +592,16 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Baker Hughes** | Machine Operator | OK-CLAREMORE | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R173168?s=gh-new-grad-jobs-2027) |
-| **Baker Hughes** | Machine Operator | OK-CLAREMORE | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R173173?s=gh-new-grad-jobs-2027) |
-| **KeyBank** | Part-Time Teller | Old Saybrook, CT | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-keybank-external-career-site-R-43808?s=gh-new-grad-jobs-2027) |
-| **KeyBank** | Teller | Old Saybrook, CT | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-keybank-external-career-site-R-43811?s=gh-new-grad-jobs-2027) |
-| **Apple** | US - Specialist | United States | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
-| **Conagra Brands** | Production Specialist ( D Shift: 6pm to 6am) | Darien, Wisconsin | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-conagrabrands-careers-us-Req-040812?s=gh-new-grad-jobs-2027) |
-| **Brown & Brown Insurance** | Insurance Producer | Houston, TX, USA | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003812?s=gh-new-grad-jobs-2027) |
-| **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 43m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-new-grad-jobs-2027) |
-| **Transamerica** | Retirement Plan Specialist I (Financial Advisor/401k Participants) (Remote) | Work From Home, USA | 43m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-transamerica-us-R20063357?s=gh-new-grad-jobs-2027) |
-| **Menasha Corporation** | Spotter Truck Driver - 1st Shift | Lakeville, Minnesota | 43m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-menasha-menashacorp-R17207?s=gh-new-grad-jobs-2027) |
+| **Baker Hughes** | Machine Operator | OK-CLAREMORE | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R173168?s=gh-new-grad-jobs-2027) |
+| **Baker Hughes** | Machine Operator | OK-CLAREMORE | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R173173?s=gh-new-grad-jobs-2027) |
+| **KeyBank** | Part-Time Teller | Old Saybrook, CT | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-keybank-external-career-site-R-43808?s=gh-new-grad-jobs-2027) |
+| **KeyBank** | Teller | Old Saybrook, CT | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-keybank-external-career-site-R-43811?s=gh-new-grad-jobs-2027) |
+| **Apple** | US - Specialist | United States | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
+| **Conagra Brands** | Production Specialist ( D Shift: 6pm to 6am) | Darien, Wisconsin | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-conagrabrands-careers-us-Req-040812?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Insurance Producer | Houston, TX, USA | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003812?s=gh-new-grad-jobs-2027) |
+| **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 47m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-new-grad-jobs-2027) |
+| **Transamerica** | Retirement Plan Specialist I (Financial Advisor/401k Participants) (Remote) | Work From Home, USA | 47m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-transamerica-us-R20063357?s=gh-new-grad-jobs-2027) |
+| **Menasha Corporation** | Spotter Truck Driver - 1st Shift | Lakeville, Minnesota | 47m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-menasha-menashacorp-R17207?s=gh-new-grad-jobs-2027) |
 | **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-new-grad-jobs-2027) |
 | **Wells Fargo** | Roving Personal Banker Northern Middlesex District | CARTERET, NJ | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591333?s=gh-new-grad-jobs-2027) |
 | **Wells Fargo** | Roving Personal Banker Northern Middlesex District | WOODBRIDGE, NJ | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591359?s=gh-new-grad-jobs-2027) |
