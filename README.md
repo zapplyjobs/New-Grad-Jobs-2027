@@ -74,7 +74,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CACI** | Junior Software Engineer - Cybersecurity R&D | Florham Park, NJ, US | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335944?s=gh-new-grad-jobs-2027) |
 | **ClickHouse** | Product Manager, Growth | United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-clickhouse-93797c26-90bb-42c9-8674-c33529059fe5?s=gh-new-grad-jobs-2027) |
 | **Anthropic** | Product Manager, Compute | San Francisco, CA  New York... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-anthropic-5504455008?s=gh-new-grad-jobs-2027) |
-| **OpenAI** | Product Manager   ChatGPT Mobile & Ecosystem | Seattle | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-openai-cbda9e12-7087-4829-aa4a-41c8550e9564?s=gh-new-grad-jobs-2027) |
+| **OpenAI** | Product Manager   ChatGPT Mobile & Ecosystem | Seattle | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-openai-cbda9e12-7087-4829-aa4a-41c8550e9564?s=gh-new-grad-jobs-2027) |
 | **Zebra** | 2027 Summer Internship (US) - Software Engineer | Lincolnshire, Illinois | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103651?s=gh-new-grad-jobs-2027) |
 | **Cboe** | UX Designer Intern | Chicago, IL | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cboe-external-career-cboe-R-4654?s=gh-new-grad-jobs-2027) |
 | **Entrust** | Software Developer I | MN | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-entrust-entrustcareers-R004517?s=gh-new-grad-jobs-2027) |
@@ -487,7 +487,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Magna** | Quality Technician - Victor - 2nd Shift | Victor, Iowa, US | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00273491?s=gh-new-grad-jobs-2027) |
+| **Magna** | Quality Technician - Victor - 2nd Shift | Victor, Iowa, US | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00273491?s=gh-new-grad-jobs-2027) |
 | **HPE** | Associate Sales Engineer Graduate | Durham, North Carolina, United... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-acjobsite-1217409?s=gh-new-grad-jobs-2027) |
 | **EliseAI** | GTM Strategy and Operations Associate   Housing | New York City | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-eliseai-bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9?s=gh-new-grad-jobs-2027) |
 | **Macy's** | Retail Sales Associate - Womens Shoes, Rosedale Center - Full Time | Roseville, MN, United States | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831261?s=gh-new-grad-jobs-2027) |
@@ -598,10 +598,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
-| **Magna** | Die Setter - Montezuma - 1st Shift | Montezuma, Iowa, US | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00271676?s=gh-new-grad-jobs-2027) |
-| **Magna** | Material Handler - Victor - 2nd Shift | Victor, Iowa, US | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00273493?s=gh-new-grad-jobs-2027) |
-| **Transamerica** | Retirement Plan Specialist I (Financial Advisor/401k Participants) (Work from home) | Work From Home, USA | 42m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-transamerica-us-R20062665?s=gh-new-grad-jobs-2027) |
+| **Apple** | US - Specialist | United States | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
+| **Magna** | Die Setter - Montezuma - 1st Shift | Montezuma, Iowa, US | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00271676?s=gh-new-grad-jobs-2027) |
+| **Magna** | Material Handler - Victor - 2nd Shift | Victor, Iowa, US | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00273493?s=gh-new-grad-jobs-2027) |
+| **Transamerica** | Retirement Plan Specialist I (Financial Advisor/401k Participants) (Work from home) | Work From Home, USA | 49m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-transamerica-us-R20062665?s=gh-new-grad-jobs-2027) |
 | **Tyson Foods** | 1st Shift - EMBREX Machine Opr HY05 - River Valley Hatchery | River Valley Hatchery -... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501569?s=gh-new-grad-jobs-2027) |
 | **GDIT** | Machinist | USA CT Pawcatuck | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233847?s=gh-new-grad-jobs-2027) |
 | **Brown & Brown Insurance** | Employee Benefits Producer | Denver, CO, USA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000002863?s=gh-new-grad-jobs-2027) |
@@ -625,7 +625,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | Plainfield, Indiana | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508039?s=gh-new-grad-jobs-2027) |
 | **UPS** | Seasonal Support Driver | Douglassville, Pennsylvania | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-e5b887ad-8c97-4acb-b3d0-506f16efc480?s=gh-new-grad-jobs-2027) |
 | **UPS** | Seasonal Warehouse Worker - Package Handler | Silverthorne, Colorado | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-0d60db70-a8c7-426b-a490-19db08a70cd3?s=gh-new-grad-jobs-2027) |
-| **Cloudflare** | Technical Program Manager, Data Center Spares and RMA | Atlanta, GA | 21h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-cloudflare-8384330?s=gh-new-grad-jobs-2027) |
+| **Cloudflare** | Technical Program Manager, Data Center Spares and RMA | Atlanta, GA | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-cloudflare-8384330?s=gh-new-grad-jobs-2027) |
 | **Axon** | Executive Assistant | Washington, District of... | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-axon-8228555003?s=gh-new-grad-jobs-2027) |
 | **Wells Fargo** | Roving Personal Banker Northern Middlesex District | WOODBRIDGE, NJ | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591359?s=gh-new-grad-jobs-2027) |
 | **Wells Fargo** | Personal Banker Neptune Community Branch | NEPTUNE, NJ | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-589152?s=gh-new-grad-jobs-2027) |
