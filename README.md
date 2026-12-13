@@ -16,8 +16,8 @@
 <p align="center">🚀 New grad, intern/co-op, and adjacent early-career roles across tech, finance, healthcare, and more, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/New%20Grad%20Jobs-23515-3FB950?style=flat&logo=briefcase" height="30" alt="New Grad Jobs">
-  <img src="https://img.shields.io/badge/Business%20%26%20Operations-3073-2F81F7?style=flat&logo=briefcase" height="30" alt="Business & Operations">
+  <img src="https://img.shields.io/badge/New%20Grad%20Jobs-23529-3FB950?style=flat&logo=briefcase" height="30" alt="New Grad Jobs">
+  <img src="https://img.shields.io/badge/Business%20%26%20Operations-3075-2F81F7?style=flat&logo=briefcase" height="30" alt="Business & Operations">
   <img src="https://img.shields.io/badge/Companies-799-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,12 +65,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Northrop Grumman** | 2027 Intern Software Engineer | United States-Florida-Melbourne | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263952?s=gh-new-grad-jobs-2027) |
+| **Northrop Grumman** | 2027 Intern Software Engineer | United States-Florida-Melbourne | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263952?s=gh-new-grad-jobs-2027) |
 | **T-Mobile** | Summer 2027 Software Engineering Internship | Overland Park, Kansas | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384171?s=gh-new-grad-jobs-2027) |
 | **T-Mobile** | Summer 2027 Software Engineering Internship | Frisco, Texas | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384375?s=gh-new-grad-jobs-2027) |
 | **T-Mobile** | Summer 2027 Software Engineering Internship | Atlanta, Georgia | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ383437?s=gh-new-grad-jobs-2027) |
 | **Northrop Grumman** | 2027  Software Engineer Intern - Chantilly VA | United States-Virginia-Chantilly | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263870?s=gh-new-grad-jobs-2027) |
-| **Pinterest** | Product Manager Intern 2027 (USA) | San Francisco, CA, US | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-pinterest-8443069?s=gh-new-grad-jobs-2027) |
+| **Pinterest** | Product Manager Intern 2027 (USA) | San Francisco, CA, US | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-pinterest-8443069?s=gh-new-grad-jobs-2027) |
 | **Motorola Solutions** | Software Engineer Cybersecurity Services - 2027 Summer Internship | Missouri, US Offsite, More... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70364?s=gh-new-grad-jobs-2027) |
 | **Boeing** | Entry-level Software Engineer–Developers | USA - El Segundo, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026529869?s=gh-new-grad-jobs-2027) |
 | **Cboe** | UX Designer Intern | Chicago, IL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cboe-external-career-cboe-R-4654?s=gh-new-grad-jobs-2027) |
@@ -88,7 +88,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **OpenAI** | Product Manager   ChatGPT Mobile & Ecosystem | Seattle | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-openai-cbda9e12-7087-4829-aa4a-41c8550e9564?s=gh-new-grad-jobs-2027) |
 | **Johnson Controls** | Software Engineering Intern | Glendale-Wisconsin-United... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30287196?s=gh-new-grad-jobs-2027) |
 | **Cisco** | Software Engineer Full Stack / Backend I (Full Time) - United States | San Jose California US | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2023935?s=gh-new-grad-jobs-2027) |
-| **Lucid Software** | Product Manager, Business Systems | Salt Lake City, UT | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-lucidsoftware-6288917004?s=gh-new-grad-jobs-2027) |
+| **Lucid Software** | Product Manager, Business Systems | Salt Lake City, UT | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-lucidsoftware-6288917004?s=gh-new-grad-jobs-2027) |
 | **Hologic** | Co-op, Software Engineer | Marlborough, MA, United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hologic-12957?s=gh-new-grad-jobs-2027) |
 | **Cisco** | Technical Product Manager - AI Native Professional Services | San Jose, California | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-cisco-2027604?s=gh-new-grad-jobs-2027) |
 | **Cisco** | Software Engineer Full Stack / Backend I (Full Time) - United States | San Jose, California | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-cisco-2023935?s=gh-new-grad-jobs-2027) |
@@ -163,7 +163,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **ByteDance** | Software Engineer Intern (Infrastructure Distributed Storage) - 2027 Start | San Jose, California | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bytedance-7714139341548554501?s=gh-new-grad-jobs-2027) |
 | **Twitch Interactive, Inc.** | Software Engineering Intern | San Francisco, CA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-3422b589-c094-4ab1-9f4d-e1ab6f2b5722?s=gh-new-grad-jobs-2027) |
 | **Twitch Interactive, Inc.** | Software Engineering Intern | San Francisco, CA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-ae5caf46-d38c-49bb-afd4-52d2ea48c2f1?s=gh-new-grad-jobs-2027) |
-| **Twitch Interactive, Inc.** | Software Engineering Intern | San Francisco, CA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-6c1588cf-65e7-4cbd-88b5-826cdaf88fa5?s=gh-new-grad-jobs-2027) |
+| **Twitch Interactive, Inc.** | Software Engineering Intern | San Francisco, CA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-c48d4814-8bb9-446d-9810-64561116943d?s=gh-new-grad-jobs-2027) |
 | **Emerson Electric** | Product Manager | Rockford, IL, United States | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-emerson-electric-26014925?s=gh-new-grad-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
@@ -371,8 +371,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | 12m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000398223?s=gh-new-grad-jobs-2027) |
-| **Cisco** | Firmware Engineer II (Co-op) - United States | Maynard, Massachusetts, US | 21h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026913?s=gh-new-grad-jobs-2027) |
+| **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | 29m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000398223?s=gh-new-grad-jobs-2027) |
+| **Cisco** | Firmware Engineer II (Co-op) - United States | Maynard, Massachusetts, US | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026913?s=gh-new-grad-jobs-2027) |
 | **Boeing** | Systems Engineering Operations Specialist (Associate or Mid-Level) | USA - Herndon, VA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026526631?s=gh-new-grad-jobs-2027) |
 | **Boeing** | Systems Engineering Operations Specialist (Associate or Mid-Level) | USA - Herndon, VA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026526630?s=gh-new-grad-jobs-2027) |
 | **Boeing** | Systems Engineer (Experienced or Senior) | USA - Huntsville, AL | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528603?s=gh-new-grad-jobs-2027) |
@@ -482,19 +482,18 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Commercial Lines Associate Account Manager | Manassas, VA | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000004061?s=gh-new-grad-jobs-2027) |
-| **Allstate** | Licensed Insurance Sales Representative - Central Region (CST) (Remote / Home-Based) | USA - TX | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R38051?s=gh-new-grad-jobs-2027) |
-| **Allstate** | Licensed Insurance Sales Representative - Eastern Region (EST) (Remote / Home-Based) | USA - FL | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R38052?s=gh-new-grad-jobs-2027) |
-| **Allstate** | Licensed Insurance Sales Representative - Western Region (PST/MST) (Remote / Home-Based) | USA - NV | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R38050?s=gh-new-grad-jobs-2027) |
-| **KBR** | Mechanical Technician | Basra, Al Başrah, Iraq | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kbr-kbr-careers-R2132415?s=gh-new-grad-jobs-2027) |
-| **AMETEK** | Middlefield Optics Technician Grinding (Trizact) CT 06455 | Middlefield, US | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/successfactors-ametek-1440595300?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Commercial Lines Associate Account Manager | Manassas, VA | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000004061?s=gh-new-grad-jobs-2027) |
+| **Allstate** | Licensed Insurance Sales Representative - Central Region (CST) (Remote / Home-Based) | USA - TX | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R38051?s=gh-new-grad-jobs-2027) |
+| **Allstate** | Licensed Insurance Sales Representative - Eastern Region (EST) (Remote / Home-Based) | USA - FL | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R38052?s=gh-new-grad-jobs-2027) |
+| **Allstate** | Licensed Insurance Sales Representative - Western Region (PST/MST) (Remote / Home-Based) | USA - NV | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R38050?s=gh-new-grad-jobs-2027) |
+| **KBR** | Mechanical Technician | Basra, Al Başrah, Iraq | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kbr-kbr-careers-R2132415?s=gh-new-grad-jobs-2027) |
 | **Northrop Grumman** | Supply Chain Coordinator Level 3 | United States-Utah-Magna | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263916?s=gh-new-grad-jobs-2027) |
-| **Wells Fargo** | Branch Operations Coordinator Bedford North | BEDFORD, TX | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591871?s=gh-new-grad-jobs-2027) |
-| **Eurofins** | Laboratory Technician l (Tuesday- Saturday/Full-Time) | Columbia, MO | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166779799?s=gh-new-grad-jobs-2027) |
+| **Wells Fargo** | Branch Operations Coordinator Bedford North | BEDFORD, TX | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591871?s=gh-new-grad-jobs-2027) |
+| **Eurofins** | Laboratory Technician l (Tuesday- Saturday/Full-Time) | Columbia, MO | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166779799?s=gh-new-grad-jobs-2027) |
 | **Eurofins** | Laboratory Technician l | Columbia, MO | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166779749?s=gh-new-grad-jobs-2027) |
 | **Eurofins** | Laboratory Technician l (On-Call) (Tuesday- Saturday) | Columbia, MO | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166779689?s=gh-new-grad-jobs-2027) |
-| **Tanium** | Sales Development Representative - FED | Addison, TX | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-tanium-8369411?s=gh-new-grad-jobs-2027) |
-| **JFrog** | Business Development Representative | Sunnyvale | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-jfrog-8472164?s=gh-new-grad-jobs-2027) |
+| **Tanium** | Sales Development Representative - FED | Addison, TX | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-tanium-8369411?s=gh-new-grad-jobs-2027) |
+| **JFrog** | Business Development Representative | Sunnyvale | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-jfrog-8472164?s=gh-new-grad-jobs-2027) |
 | **Macy's** | Retail Sales Associate, Walnut Creek Broadway Plaza - Part Time | Walnut Creek, CA, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831098?s=gh-new-grad-jobs-2027) |
 | **Macy's** | Seasonal Retail Sales Associate, Flushing | Flushing, NY, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831084?s=gh-new-grad-jobs-2027) |
 | **Macy's** | Retail Sales Associate, Temecula Promenade - Part Time | Temecula, CA, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831100?s=gh-new-grad-jobs-2027) |
@@ -582,6 +581,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Wells Fargo** | Branch Operations Coordinator Helena East | HELENA, MT | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-568565?s=gh-new-grad-jobs-2027) |
 | **Wells Fargo** | Branch Operations Coordinator Hastings | HASTINGS, MN | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591065?s=gh-new-grad-jobs-2027) |
 | **Tanium** | Manager, Sales Development | Addison, TX | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-tanium-8458551?s=gh-new-grad-jobs-2027) |
+| **Skydio** | Recruiting Coordinator (Junior Recruiter Track) | San Mateo, California, United... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-skydio-547038e0-b191-4972-8766-f1fd176cd0d6?s=gh-new-grad-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -593,56 +593,55 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Transamerica** | Retirement Plan Specialist I (Financial Advisor/401k Participants) (Remote) | Work From Home, USA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-transamerica-us-R20063357?s=gh-new-grad-jobs-2027) |
-| **Menasha Corporation** | Spotter Truck Driver - 1st Shift | Lakeville, Minnesota | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-menasha-menashacorp-R17207?s=gh-new-grad-jobs-2027) |
-| **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-new-grad-jobs-2027) |
-| **Wells Fargo** | Roving Personal Banker Northern Middlesex District | WOODBRIDGE, NJ | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591359?s=gh-new-grad-jobs-2027) |
-| **Wells Fargo** | Personal Banker Neptune Community Branch | NEPTUNE, NJ | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-589152?s=gh-new-grad-jobs-2027) |
-| **Wells Fargo** | Personal Banker Allaire Branch | WALL TOWNSHIP, NJ | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-589314?s=gh-new-grad-jobs-2027) |
-| **Brown & Brown Insurance** | Insurance Producer | Houston, TX, USA | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003812?s=gh-new-grad-jobs-2027) |
-| **Apple** | US - Specialist | United States | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
-| **Conagra Brands** | Production Specialist ( D Shift: 6pm to 6am) | Darien, Wisconsin | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-conagrabrands-careers-us-Req-040812?s=gh-new-grad-jobs-2027) |
-| **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-new-grad-jobs-2027) |
-| **Stanley Black & Decker** | Engineering Intern, Materials – Summer 2027 | Towson, MD, United States | 52m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-new-grad-jobs-2027) |
-| **General Motors** | 2027 Summer Intern - Warehouse Operations Intern | 3 Locations | 53m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619684?s=gh-new-grad-jobs-2027) |
+| **Apple** | US - Specialist | United States | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
+| **Transamerica** | Retirement Plan Specialist I (Financial Advisor/401k Participants) (Remote) | Work From Home, USA | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-transamerica-us-R20063357?s=gh-new-grad-jobs-2027) |
+| **Menasha Corporation** | Spotter Truck Driver - 1st Shift | Lakeville, Minnesota | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-menasha-menashacorp-R17207?s=gh-new-grad-jobs-2027) |
+| **Northrop Grumman** | 2027 Contract Administration Intern - Oklahoma City (OK) | United States-Oklahoma-Oklahoma... | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-new-grad-jobs-2027) |
+| **Wells Fargo** | Roving Personal Banker Northern Middlesex District | WOODBRIDGE, NJ | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591359?s=gh-new-grad-jobs-2027) |
+| **Wells Fargo** | Personal Banker Neptune Community Branch | NEPTUNE, NJ | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-589152?s=gh-new-grad-jobs-2027) |
+| **Wells Fargo** | Personal Banker Allaire Branch | WALL TOWNSHIP, NJ | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-589314?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Insurance Producer | Houston, TX, USA | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003812?s=gh-new-grad-jobs-2027) |
+| **Conagra Brands** | Production Specialist ( D Shift: 6pm to 6am) | Darien, Wisconsin | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-conagrabrands-careers-us-Req-040812?s=gh-new-grad-jobs-2027) |
+| **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-new-grad-jobs-2027) |
+| **Stanley Black & Decker** | Engineering Intern, Materials – Summer 2027 | Towson, MD, United States | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-new-grad-jobs-2027) |
+| **General Motors** | 2027 Summer Intern - Warehouse Operations Intern | 3 Locations | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619684?s=gh-new-grad-jobs-2027) |
 | **Tyson Foods** | Cobb - 1st Shift Processing | Wadesboro Hatchery / Transp -... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501765?s=gh-new-grad-jobs-2027) |
 | **Baker Hughes** | Machine Operator | OK-CLAREMORE | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R173168?s=gh-new-grad-jobs-2027) |
 | **Baker Hughes** | Machine Operator | OK-CLAREMORE | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R173173?s=gh-new-grad-jobs-2027) |
-| **Cloudflare** | Technical Program Manager, Data Center Spares and RMA | Atlanta, GA | 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-cloudflare-8384330?s=gh-new-grad-jobs-2027) |
+| **Cloudflare** | Technical Program Manager, Data Center Spares and RMA | Atlanta, GA | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-cloudflare-8384330?s=gh-new-grad-jobs-2027) |
 | **Axon** | Executive Assistant | Washington, District of... | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-axon-8228555003?s=gh-new-grad-jobs-2027) |
-| **Olsson** | Survey Party Chief | North Kansas City, MO | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-olsson-5509539008?s=gh-new-grad-jobs-2027) |
-| **AMETEK** | Smithfield CNC Machinist 2 Weekend 1st ShiftMachine Shop UT 84335 | Smithfield, US | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/successfactors-ametek-1440708200?s=gh-new-grad-jobs-2027) |
+| **Olsson** | Survey Party Chief | North Kansas City, MO | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-olsson-5509539008?s=gh-new-grad-jobs-2027) |
 | **Boeing** | Agile Release Train Engineer (Experienced or Senior) | USA - Berkeley, MO | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026522470?s=gh-new-grad-jobs-2027) |
-| **Tyson Foods** | General Production Labor 2nd Shift (December) Carthage, MS | Carthage Plant (Choctaw) -... | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0499876?s=gh-new-grad-jobs-2027) |
+| **Tyson Foods** | General Production Labor 2nd Shift (December) Carthage, MS | Carthage Plant (Choctaw) -... | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0499876?s=gh-new-grad-jobs-2027) |
 | **UPS** | Seasonal Support Driver | Bethlehem, Pennsylvania | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-c065be28-1365-46fb-a5f0-5a28b90bd2c4?s=gh-new-grad-jobs-2027) |
 | **Boston Scientific** | CRM Field Clinical Representative - Houston, TX | Houston US-TX, United States   N/A | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-bostonscientific-563602813905398?s=gh-new-grad-jobs-2027) |
 | **2K Games** | Junior Game Capture Artist | Los Angeles, California, United... | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-2k-8225674003?s=gh-new-grad-jobs-2027) |
 | **UPS** | Driver Helper | Jeanerette, Louisiana | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-b42a8c21-04e2-44f9-932f-710cacd5536e?s=gh-new-grad-jobs-2027) |
 | **UPS** | Driver Helper | Virginia Beach, Virginia | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ups-06293ee8-5901-408b-8aa9-f5c46e289b9e?s=gh-new-grad-jobs-2027) |
-| **Cisco** | Engineering Project Manager | RTP North Carolina US | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031198?s=gh-new-grad-jobs-2027) |
-| **Cisco** | Engineering Project Manager | RTP North Carolina US | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031199?s=gh-new-grad-jobs-2027) |
-| **SpaceX** | Scheduler (Power Generation) | Starbase, TX | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8984300002?s=gh-new-grad-jobs-2027) |
+| **Cisco** | Engineering Project Manager | RTP North Carolina US | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031198?s=gh-new-grad-jobs-2027) |
+| **Cisco** | Engineering Project Manager | RTP North Carolina US | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2031199?s=gh-new-grad-jobs-2027) |
+| **SpaceX** | Scheduler (Power Generation) | Starbase, TX | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8984300002?s=gh-new-grad-jobs-2027) |
 | **Eaton** | Assembler | Greenwood, South Carolina, USA,... | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-eaton-687240795624?s=gh-new-grad-jobs-2027) |
 | **Northrop Grumman** | Administrative Assistant 3 | United States-Alabama-Huntsville | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263901?s=gh-new-grad-jobs-2027) |
-| **Eaton** | Painter - 2nd Shift (Transformers) | Waukesha, Wisconsin, USA, 53188 | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-eaton-687240027872?s=gh-new-grad-jobs-2027) |
-| **Eurofins** | Laboratory Analyst I, Eurofins Environment Testing Northern California - Air Toxics, Folsom, CA | Folsom, CA | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166760320?s=gh-new-grad-jobs-2027) |
+| **Eaton** | Painter - 2nd Shift (Transformers) | Waukesha, Wisconsin, USA, 53188 | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-eaton-687240027872?s=gh-new-grad-jobs-2027) |
+| **Eurofins** | Laboratory Analyst I, Eurofins Environment Testing Northern California - Air Toxics, Folsom, CA | Folsom, CA | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166760320?s=gh-new-grad-jobs-2027) |
 | **Eaton** | Tanker - 2nd Shift (Transformers) | Waukesha, Wisconsin, USA, 53188 | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-eaton-687240809535?s=gh-new-grad-jobs-2027) |
 | **Bosch Group** | Semi Fab Operator | Roseville, CA | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-BoschGroup-744000166757069?s=gh-new-grad-jobs-2027) |
 | **Flexport** | Customs Associate | U.S. Remote | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-flexport-8477952?s=gh-new-grad-jobs-2027) |
 | **Eurofins** | Laboratory Assistant (Full-Time) | Lancaster, PA | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166756849?s=gh-new-grad-jobs-2027) |
 | **Eurofins** | Laboratory Assistant (Sunday - Thursday) | Lancaster, PA | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166756809?s=gh-new-grad-jobs-2027) |
 | **Samsung Semiconductor** | Associate Sales Administration | Houston, Texas, United States | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8232913003?s=gh-new-grad-jobs-2027) |
-| **Harbinger Motors** | Intern, Zonal Control Modules | Garden Grove, CA | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-harbingermotors-5277649007?s=gh-new-grad-jobs-2027) |
-| **Oracle** | Data Center - Project Controls Scheduler (Nashville, TN) | Nashville, TN, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-oracle-353771?s=gh-new-grad-jobs-2027) |
+| **Harbinger Motors** | Intern, Zonal Control Modules | Garden Grove, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-harbingermotors-5277649007?s=gh-new-grad-jobs-2027) |
+| **Macy's** | At Your Service Center Associate, Louis Joliet - Full Time | Joliet, IL, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831056?s=gh-new-grad-jobs-2027) |
+| **Macy's** | Beauty Advisor - Prestige Beauty, Mall of America - Part Time | Bloomington, MN, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831067?s=gh-new-grad-jobs-2027) |
+| **Macy's** | At Your Service Center Associate, Santa Rosa Plaza - Full Time | Santa Rosa, CA, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831066?s=gh-new-grad-jobs-2027) |
 | **Kohl's** | Early Talent - 2027 - D2 Milwaukee West - Store Leadership Trainee | Waukesha, Wisconsin | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508915?s=gh-new-grad-jobs-2027) |
 | **Kohl's** | Early Talent - 2027 - D20 Pittsburgh - Store Leadership Trainee | Pittsburgh, Pennsylvania | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508888?s=gh-new-grad-jobs-2027) |
 | **Kohl's** | Early Talent - 2027 - E-Fulfillment Centers - Leadership Management Internship | Plainfield, Indiana | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-kohl-s-R508039?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Family Medicine Physician | Kyle, TX | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-10053?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Primary Care Family Medicine Physician | Jacksonville, FL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1281682?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Registered Nurse ED | Wichita, KS | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-1323925?s=gh-new-grad-jobs-2027) |
-| **Macy's** | At Your Service Center Associate, Louis Joliet - Full Time | Joliet, IL, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831056?s=gh-new-grad-jobs-2027) |
-| **Macy's** | Beauty Advisor - Prestige Beauty, Mall of America - Part Time | Bloomington, MN, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831067?s=gh-new-grad-jobs-2027) |
-| **Macy's** | At Your Service Center Associate, Santa Rosa Plaza - Full Time | Santa Rosa, CA, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831066?s=gh-new-grad-jobs-2027) |
+| **Oracle** | Data Center - Project Controls Scheduler (Nashville, TN) | Nashville, TN, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-oracle-353771?s=gh-new-grad-jobs-2027) |
 | **JPMorgan Chase** | Portfolio Solutions & Research Support Associate | Newark, DE, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210808360?s=gh-new-grad-jobs-2027) |
 | **Cencora** | Warehouse Associate Full Time Days | Montclair, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-cencora-R2621396?s=gh-new-grad-jobs-2027) |
 | **Apple** | Project Manager - Digital Commerce (Apple Store Online) | Austin | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200699402?s=gh-new-grad-jobs-2027) |
@@ -659,6 +658,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Vanguard** | Kubernetes Platform Junior Engineer | Malvern, PA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-vanguard-vanguard-external-179294?s=gh-new-grad-jobs-2027) |
 | **AeroVironment** | Industrial Security Representative | San Luis Obispo, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-avav-avav-9607?s=gh-new-grad-jobs-2027) |
 | **Transamerica** | CX Communications Manager | Denver Colorado | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-transamerica-us-R20063474?s=gh-new-grad-jobs-2027) |
+| **Trane Technologies** | Engineering Coop | Noblesville, Indiana | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21397?s=gh-new-grad-jobs-2027) |
 | **Menasha Corporation** | Isowa Flexo Folder Gluer Helper - 2nd Shift | Lakeville, Minnesota | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16754?s=gh-new-grad-jobs-2027) |
 | **Menasha Corporation** | Warehouse Associate (Night Shift)-Onsite Oshkosh SC | Inman, SC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-menasha-menashacorp-R16665?s=gh-new-grad-jobs-2027) |
 | **NREL** | Graduate Intern (Year Round) Grid Planning Modeling | Golden, CO | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nrel-nlr-R14651?s=gh-new-grad-jobs-2027) |
@@ -779,7 +779,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 23515 current opportunities from 799 companies**
+**🎯 23529 current opportunities from 799 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
