@@ -482,7 +482,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **EliseAI** | GTM Strategy and Operations Associate   Housing | New York City | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-eliseai-bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9?s=gh-new-grad-jobs-2027) |
+| **EliseAI** | GTM Strategy and Operations Associate   Housing | New York City | 37m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-eliseai-bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Pharmacy Advocate Technician | Evansville, IN | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-41076?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Inpatient Pharmacy Technician | Baltimore, MD | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-40272?s=gh-new-grad-jobs-2027) |
 | **Ascension** | Telemetry Technician | Indianapolis, IN | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-ascension-21733?s=gh-new-grad-jobs-2027) |
@@ -593,7 +593,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
+| **Apple** | US - Specialist | United States | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
 | **Tyson Foods** | 1st Shift - EMBREX Machine Opr HY05 - River Valley Hatchery | River Valley Hatchery -... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501569?s=gh-new-grad-jobs-2027) |
 | **Brown & Brown Insurance** | Employee Benefits Producer | Denver, CO, USA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000002863?s=gh-new-grad-jobs-2027) |
 | **Brown & Brown Insurance** | Associate Producer | Milwaukee, WI, USA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000003835?s=gh-new-grad-jobs-2027) |
@@ -616,7 +616,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Macy's** | Holiday Gift Guide Retail Sales Ambassador, Woodlands Mall - Full Time | The Woodlands, TX, United States | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831306?s=gh-new-grad-jobs-2027) |
 | **Macy's** | Holiday Gift Guide Retail Sales Ambassador, Woodfield - Full Time | Schaumburg, IL, United States | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831314?s=gh-new-grad-jobs-2027) |
 | **Macy's** | Seasonal Retail Support Associate - Shoe Expeditor, North Star Mall | San Antonio, TX, United States | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-macys-REQ_831192?s=gh-new-grad-jobs-2027) |
-| **Cloudflare** | Technical Program Manager, Data Center Spares and RMA | Atlanta, GA | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-cloudflare-8384330?s=gh-new-grad-jobs-2027) |
+| **Cloudflare** | Technical Program Manager, Data Center Spares and RMA | Atlanta, GA | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-cloudflare-8384330?s=gh-new-grad-jobs-2027) |
 | **Axon** | Executive Assistant | Washington, District of... | 21h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-axon-8228555003?s=gh-new-grad-jobs-2027) |
 | **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355?s=gh-new-grad-jobs-2027) |
 | **Wells Fargo** | Roving Personal Banker Northern Middlesex District | CARTERET, NJ | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591333?s=gh-new-grad-jobs-2027) |
