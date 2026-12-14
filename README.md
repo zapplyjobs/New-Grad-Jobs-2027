@@ -389,7 +389,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Canyon AeroConnect** | Electrical Engineering Intern | Prescott, Arizona | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-165?s=gh-new-grad-jobs-2027) |
 | **Canyon AeroConnect** | Test Engineering Intern | Prescott, Arizona | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-166?s=gh-new-grad-jobs-2027) |
 | **Canyon AeroConnect** | Mechanical Engineering Intern | Prescott, Arizona | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-179?s=gh-new-grad-jobs-2027) |
-| **Lockheed Martin** | Systems Engineering Intern | Sunnyvale, CA | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477855362?s=gh-new-grad-jobs-2027) |
+| **Lockheed Martin** | Systems Engineering Intern | Sunnyvale, CA | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477855362?s=gh-new-grad-jobs-2027) |
 | **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000398223?s=gh-new-grad-jobs-2027) |
 | **Moog** | Intern, Manufacturing/Industrial Engineering | Buffalo, NY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21965?s=gh-new-grad-jobs-2027) |
 | **Cisco** | Firmware Engineer II (Co-op) - United States | Maynard, Massachusetts, US | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026913?s=gh-new-grad-jobs-2027) |
@@ -494,9 +494,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **KBR** | Production Power Technician | Basra, Al Başrah, Iraq | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kbr-kbr-careers-R2132409?s=gh-new-grad-jobs-2027) |
-| **Baker Hughes** | Account Manager Sales - Downstream Chemicals | TX-Valero Refinery 1147... | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R167419?s=gh-new-grad-jobs-2027) |
-| **Southwest Airlines** | Facilities Project Manager | Dallas, TX | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-swa-external-R-2026-75283?s=gh-new-grad-jobs-2027) |
+| **KBR** | Production Power Technician | Basra, Al Başrah, Iraq | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kbr-kbr-careers-R2132409?s=gh-new-grad-jobs-2027) |
+| **Baker Hughes** | Account Manager Sales - Downstream Chemicals | TX-Valero Refinery 1147... | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R167419?s=gh-new-grad-jobs-2027) |
+| **Southwest Airlines** | Facilities Project Manager | Dallas, TX | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-swa-external-R-2026-75283?s=gh-new-grad-jobs-2027) |
 | **Microsoft** | Data Center Technician | United States | 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070481?s=gh-new-grad-jobs-2027) |
 | **Wells Fargo** | Vendor Finance Inventory Account Manager | IRVING, TX | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-590498?s=gh-new-grad-jobs-2027) |
 | **NeuroSpark** | Account Manager | Santa Clara, CA | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-neurospark-bb924120-99bc-4361-8dd4-37229f1969ad?s=gh-new-grad-jobs-2027) |
@@ -605,17 +605,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **ABB** | Machine Operator Entry 1st Shift | USA, TN, Selmer | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00055890?s=gh-new-grad-jobs-2027) |
-| **ABB** | Machine Operator Entry 2nd Shift | USA, TN, Selmer | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00056093?s=gh-new-grad-jobs-2027) |
-| **Baker Hughes** | Asset Planner | Jw, ID | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R170645?s=gh-new-grad-jobs-2027) |
-| **Apple** | US - Specialist | United States | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
-| **Oshkosh Corporation** | Material Handler I - 1st Shift | Mcintire, Iowa, United States | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52387?s=gh-new-grad-jobs-2027) |
-| **Brown & Brown Insurance** | Workers' Compensation Claim Manager | Tacoma, WA, USA | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000002908?s=gh-new-grad-jobs-2027) |
-| **Brown & Brown Insurance** | Insurance Administrative Assistant | Tallahassee, FL, USA | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000002455?s=gh-new-grad-jobs-2027) |
-| **American Fidelity** | Product Strategy Analyst I | Oklahoma City, Oklahoma | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-americanfidelity-external-JR1178?s=gh-new-grad-jobs-2027) |
-| **PNC Financial Services** | Client Experience Associate | OH - Cincinnati | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pnc-external-R243923?s=gh-new-grad-jobs-2027) |
-| **PNC Financial Services** | Relationship Business Banking Specialist | KY - Lexington | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pnc-external-R243918?s=gh-new-grad-jobs-2027) |
-| **DoorDash** | Executive Assistant | United States - Remote | 48m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-doordashusa-8484396?s=gh-new-grad-jobs-2027) |
+| **ABB** | Machine Operator Entry 1st Shift | USA, TN, Selmer | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00055890?s=gh-new-grad-jobs-2027) |
+| **ABB** | Machine Operator Entry 2nd Shift | USA, TN, Selmer | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00056093?s=gh-new-grad-jobs-2027) |
+| **Baker Hughes** | Asset Planner | Jw, ID | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R170645?s=gh-new-grad-jobs-2027) |
+| **Apple** | US - Specialist | United States | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-114438158?s=gh-new-grad-jobs-2027) |
+| **Oshkosh Corporation** | Material Handler I - 1st Shift | Mcintire, Iowa, United States | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52387?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Workers' Compensation Claim Manager | Tacoma, WA, USA | 36m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000002908?s=gh-new-grad-jobs-2027) |
+| **Brown & Brown Insurance** | Insurance Administrative Assistant | Tallahassee, FL, USA | 36m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000002455?s=gh-new-grad-jobs-2027) |
+| **American Fidelity** | Product Strategy Analyst I | Oklahoma City, Oklahoma | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-americanfidelity-external-JR1178?s=gh-new-grad-jobs-2027) |
+| **PNC Financial Services** | Client Experience Associate | OH - Cincinnati | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pnc-external-R243923?s=gh-new-grad-jobs-2027) |
+| **PNC Financial Services** | Relationship Business Banking Specialist | KY - Lexington | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pnc-external-R243918?s=gh-new-grad-jobs-2027) |
+| **DoorDash** | Executive Assistant | United States - Remote | 53m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-doordashusa-8484396?s=gh-new-grad-jobs-2027) |
 | **Clarios** | Machine Operator | OR | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51721?s=gh-new-grad-jobs-2027) |
 | **Transamerica** | Retirement Plan Specialist I (Financial Advisor/401k Participants) (Work from home) | Work From Home, USA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-transamerica-us-R20062665?s=gh-new-grad-jobs-2027) |
 | **Tyson Foods** | Cobb- Poultry Selection Worker | Grand Meadow Farms - Spavinaw,... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501824?s=gh-new-grad-jobs-2027) |
