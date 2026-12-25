@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 8m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
+| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
 | **Tesla** | Quality Engineering Technician, Model Y, Exteriors | AUSTIN, TX, United States | First seen 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292375?utm_source=zapply) |
 | **Tesla** | Quality Engineering Technician, Model Y, Seats | AUSTIN, TX, United States | First seen 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292372?utm_source=zapply) |
 | **Tesla** | Internship, Equipment or Process Engineer, Manufacturing (Summer 2027) | Fremont, CA, United States | First seen 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292370?utm_source=zapply) |
@@ -620,11 +620,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
-| **Brown & Brown Insurance** | Assistant Broker | Morristown, NJ, USA | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Morristown-NJ-USA/Assistant-Broker_R26_0000004222-1?utm_source=zapply) |
-| **Brown & Brown Insurance** | Employee Benefits Producer | Maitland, FL, USA | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Maitland-FL-USA/Employee-Benefits-Producer_R26_0000003335?utm_source=zapply) |
-| **Brown & Brown Insurance** | Insurance Assistant | Marlton, NJ, USA | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Marlton-NJ-USA/Insurance-Assistant_R26_0000003978?utm_source=zapply) |
-| **Cisco** | M&A Integration Project Manager | RTP North Carolina US | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/M-A-Integration-Project-Manager_2030913?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Brown & Brown Insurance** | Assistant Broker | Morristown, NJ, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Morristown-NJ-USA/Assistant-Broker_R26_0000004222-1?utm_source=zapply) |
+| **Brown & Brown Insurance** | Employee Benefits Producer | Maitland, FL, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Maitland-FL-USA/Employee-Benefits-Producer_R26_0000003335?utm_source=zapply) |
+| **Brown & Brown Insurance** | Insurance Assistant | Marlton, NJ, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Marlton-NJ-USA/Insurance-Assistant_R26_0000003978?utm_source=zapply) |
+| **Cisco** | M&A Integration Project Manager | RTP North Carolina US | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/M-A-Integration-Project-Manager_2030913?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
 | **Tesla** | Learning Engineering Associate Manager | AUSTIN, TX, United States | First seen 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293805?utm_source=zapply) |
 | **Tesla** | Parts Advisor (Night Shift) | Charlotte, NC, United States | First seen 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293119?utm_source=zapply) |
