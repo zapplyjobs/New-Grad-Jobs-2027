@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
+| **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
 | **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Eatonville, FL, United States | First seen 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291910?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Merritt Island, FL, United States | First seen 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291909?utm_source=zapply) |
@@ -620,11 +620,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
-| **Momentive** | Mixing Operator,  2nd Shift | IN Garrett | 43m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://momentive.wd1.myworkdayjobs.com/MC/job/US-IN-Garrett/Mixing-Operator---2nd-Shift_R10197?utm_source=zapply) |
-| **Parsons** | Civil Engineer Intern - Summer 2027 | GA, Atlanta, R187852 | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---GA-Atlanta/Civil-Engineer-Intern---Summer-2027_R187852?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Momentive** | Mixing Operator,  2nd Shift | IN Garrett | 52m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://momentive.wd1.myworkdayjobs.com/MC/job/US-IN-Garrett/Mixing-Operator---2nd-Shift_R10197?utm_source=zapply) |
+| **Parsons** | Civil Engineer Intern - Summer 2027 | GA, Atlanta, R187852 | First seen 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---GA-Atlanta/Civil-Engineer-Intern---Summer-2027_R187852?utm_source=zapply) |
 | **GDIT** | DoS Technical Help Desk | USA TX El Paso | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TX-El-Paso/DoS-Technical-Help-Desk_RQ234586?utm_source=zapply) |
-| **PopStroke** | Busser/Runner(I-Drive) | Orlando, FL | First seen 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/popstroke-job-board-1924/jobs/746e19ed-1074-441b-a69a-2e9d892a6b73?utm_source=zapply) |
+| **PopStroke** | Busser/Runner(I-Drive) | Orlando, FL | First seen 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/popstroke-job-board-1924/jobs/746e19ed-1074-441b-a69a-2e9d892a6b73?utm_source=zapply) |
 | **Parsons** | Bridge and Structural Intern | WA, Seattle, R187778 | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---WA-Seattle/Bridge-and-Structural-Intern_R187778?utm_source=zapply) |
 | **Parsons** | PROGRAM MANAGER, ELECTRONIC SECURITY SYSTEMS | AL, Huntsville, R187744 | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---AL-Huntsville/PROGRAM-MANAGER--ELECTRONIC-SECURITY-SYSTEMS_R187744?utm_source=zapply) |
 | **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170?utm_source=zapply) |
