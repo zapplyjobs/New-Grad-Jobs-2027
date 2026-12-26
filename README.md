@@ -509,8 +509,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
-| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
+| **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
+| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Eatonville, FL, United States | First seen 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291910?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Merritt Island, FL, United States | First seen 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291909?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Delray Beach, FL, United States | First seen 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291908?utm_source=zapply) |
@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **GDIT** | DoS Technical Help Desk | USA TX El Paso | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TX-El-Paso/DoS-Technical-Help-Desk_RQ234586?utm_source=zapply) |
-| **Apple** | US - Specialist | United States | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
-| **Schweitzer Engineering Laboratories** | Assembler - Charlotte-Day Shift | North Carolina - Charlotte | First seen 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Assembler_2025-16200?utm_source=zapply) |
+| **GDIT** | DoS Technical Help Desk | USA TX El Paso | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TX-El-Paso/DoS-Technical-Help-Desk_RQ234586?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Schweitzer Engineering Laboratories** | Assembler - Charlotte-Day Shift | North Carolina - Charlotte | First seen 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Assembler_2025-16200?utm_source=zapply) |
 | **Parsons** | Bridge and Structural Intern | WA, Seattle, R187778 | First seen 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---WA-Seattle/Bridge-and-Structural-Intern_R187778?utm_source=zapply) |
 | **Parsons** | PROGRAM MANAGER, ELECTRONIC SECURITY SYSTEMS | AL, Huntsville, R187744 | First seen 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---AL-Huntsville/PROGRAM-MANAGER--ELECTRONIC-SECURITY-SYSTEMS_R187744?utm_source=zapply) |
 | **Parsons** | PROGRAM MANAGER, UTILITY MONITORING AND CONTROL SYSTEMS | AL, Huntsville, R187747 | First seen 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---AL-Huntsville/PROGRAM-MANAGER--UTILITY-MONITORING-AND-CONTROL-SYSTEMS_R187747?utm_source=zapply) |
