@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 41m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
+| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
 | **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Eatonville, FL, United States | First seen 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291910?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Merritt Island, FL, United States | First seen 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291909?utm_source=zapply) |
@@ -568,7 +568,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Alarm.com** | Support Operations Associate – Technical Support | Carrollton, TX | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/alarmcom/jobs/8999263002?utm_source=zapply) |
 | **Skydio** | Dock Technician | San Mateo, California, United... | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/skydio/2312722d-beff-47df-b6eb-fa1242e78c7e?utm_source=zapply) |
 | **Alo Yoga** | Sales Associate (Full-Time) - Vail Village | Vail Village, Vail, CO (10167) | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/aloyoga/jobs/6306159004?gh_jid=6306159004&utm_source=zapply) |
-| **Eurofins** | Laboratory Metrology Technician I | Lenexa, KS | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000168802769?utm_source=zapply) |
+| **Eurofins** | Laboratory Metrology Technician I | Lenexa, KS | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000168802769?utm_source=zapply) |
 | **The Toro Company** | Quality Technician - American Augers | West Salem, OH | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/West-Salem-OH/Quality-Technician---American-Augers_JR18062-1?utm_source=zapply) |
 | **The Toro Company** | Entry-Level Service Technician - HammerHead | Lake Mills, WI | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Lake-Mills-WI/Service-Technician---HammerHead_JR17894?utm_source=zapply) |
 | **Regal Rexnord** | Manual Machinist, Gear Cutter & Hobbing Technician | Cleveland, Ohio, United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Cleveland-Ohio-United-States/Manual-Machinist--Gear-Cutter---Hobbing-Technician_R26_04000?utm_source=zapply) |
@@ -620,9 +620,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Momentive** | Mixing Operator,  2nd Shift | IN Garrett | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://momentive.wd1.myworkdayjobs.com/MC/job/US-IN-Garrett/Mixing-Operator---2nd-Shift_R10197?utm_source=zapply) |
-| **Apple** | US - Specialist | United States | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
-| **Parsons** | Civil Engineer Intern - Summer 2027 | GA, Atlanta, R187852 | First seen 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---GA-Atlanta/Civil-Engineer-Intern---Summer-2027_R187852?utm_source=zapply) |
+| **Momentive** | Mixing Operator,  2nd Shift | IN Garrett | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://momentive.wd1.myworkdayjobs.com/MC/job/US-IN-Garrett/Mixing-Operator---2nd-Shift_R10197?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Parsons** | Civil Engineer Intern - Summer 2027 | GA, Atlanta, R187852 | First seen 38m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---GA-Atlanta/Civil-Engineer-Intern---Summer-2027_R187852?utm_source=zapply) |
 | **GDIT** | DoS Technical Help Desk | USA TX El Paso | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TX-El-Paso/DoS-Technical-Help-Desk_RQ234586?utm_source=zapply) |
 | **PopStroke** | Busser/Runner(I-Drive) | Orlando, FL | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/popstroke-job-board-1924/jobs/746e19ed-1074-441b-a69a-2e9d892a6b73?utm_source=zapply) |
 | **Parsons** | Bridge and Structural Intern | WA, Seattle, R187778 | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---WA-Seattle/Bridge-and-Structural-Intern_R187778?utm_source=zapply) |
