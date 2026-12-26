@@ -509,8 +509,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
-| **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 49m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
+| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
+| **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 54m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Eatonville, FL, United States | First seen 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291910?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Merritt Island, FL, United States | First seen 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291909?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Delray Beach, FL, United States | First seen 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291908?utm_source=zapply) |
@@ -576,7 +576,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Vultr** | Data Center Technician (Kansas City) | Kansas City, MO | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/d82021a2-23fb-4a03-9478-2b29fb588ddc?utm_source=zapply) |
 | **CoreWeave** | Data Center Technician - Cincinnati, OH | Cincinnati, OH | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://coreweave.com/careers/job?4738259006=&board=coreweave&gh_jid=4738259006&utm_source=zapply) |
 | **Microsoft** | Recruiter, Microsoft Engineering | Redmond, Washington, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557140519?utm_source=zapply) |
-| **Lockheed Martin** | Logistics/Property Manager | Vandenberg AFB, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996476923712?utm_source=zapply) |
+| **Lockheed Martin** | Logistics/Property Manager | Vandenberg AFB, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996476923712?utm_source=zapply) |
 | **Perplexity** | Commercial Account Executive | Austin | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Perplexity/bc417600-17a8-4af7-b8e7-c7f8316a10d4?utm_source=zapply) |
 | **Magna** | Supply Chain Coordinator (m/w/x) | Assamstadt, DE | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/Assamstadt-DE/Supply-Chain-Coordinator_R00273586?utm_source=zapply) |
 | **Regal Rexnord** | Manual Machinist, Gear Cutter & Hobbing Technician | Cleveland, Ohio, United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Cleveland-Ohio-United-States/Manual-Machinist--Gear-Cutter---Hobbing-Technician_R26_04000?utm_source=zapply) |
@@ -620,8 +620,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Momentive** | Mixing Operator,  2nd Shift | IN Garrett | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://momentive.wd1.myworkdayjobs.com/MC/job/US-IN-Garrett/Mixing-Operator---2nd-Shift_R10197?utm_source=zapply) |
-| **Apple** | US - Specialist | United States | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Momentive** | Mixing Operator,  2nd Shift | IN Garrett | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://momentive.wd1.myworkdayjobs.com/MC/job/US-IN-Garrett/Mixing-Operator---2nd-Shift_R10197?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 36m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
 | **PopStroke** | Busser/Runner(I-Drive) | Orlando, FL | First seen 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/popstroke-job-board-1924/jobs/746e19ed-1074-441b-a69a-2e9d892a6b73?utm_source=zapply) |
 | **GDIT** | DoS Technical Help Desk | USA TX El Paso | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TX-El-Paso/DoS-Technical-Help-Desk_RQ234586?utm_source=zapply) |
 | **Parsons** | Bridge and Structural Intern | WA, Seattle, R187778 | First seen 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---WA-Seattle/Bridge-and-Structural-Intern_R187778?utm_source=zapply) |
