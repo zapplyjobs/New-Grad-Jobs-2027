@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
+| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
 | **Tesla** | Internship, Firmware Engineer, New Programs Engineering (Summer 2027) | FREMONT, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291785?utm_source=zapply) |
 | **Tesla** | Internship, Aerodynamics Engineering, New Programs Engineering (Summer 2027) | Hawthorne, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291784?utm_source=zapply) |
 | **Tesla** | Internship, Mechanical Engineer, Tribology, Drive Systems (Summer 2027) | Palo Alto, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291769?utm_source=zapply) |
@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
+| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
 | **ASML** | Internship- Logistics Time Studies | Wilton, CT, USA | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship--Logistics-Time-Studies_J-00362150?utm_source=zapply) |
 | **ASML** | Internship - Logistics Time Studies | Wilton, CT, USA | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Logistics-Time-Studies_J-00362147?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Eatonville, FL, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291910?utm_source=zapply) |
@@ -620,11 +620,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
-| **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 18m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
-| **Brown & Brown Insurance** | Assistant Broker | Morristown, NJ, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Morristown-NJ-USA/Assistant-Broker_R26_0000004222-1?utm_source=zapply) |
-| **Brown & Brown Insurance** | Employee Benefits Producer | Maitland, FL, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Maitland-FL-USA/Employee-Benefits-Producer_R26_0000003335?utm_source=zapply) |
-| **Brown & Brown Insurance** | Insurance Assistant | Marlton, NJ, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Marlton-NJ-USA/Insurance-Assistant_R26_0000003978?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 23m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
+| **Brown & Brown Insurance** | Assistant Broker | Morristown, NJ, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Morristown-NJ-USA/Assistant-Broker_R26_0000004222-1?utm_source=zapply) |
+| **Brown & Brown Insurance** | Employee Benefits Producer | Maitland, FL, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Maitland-FL-USA/Employee-Benefits-Producer_R26_0000003335?utm_source=zapply) |
+| **Brown & Brown Insurance** | Insurance Assistant | Marlton, NJ, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Marlton-NJ-USA/Insurance-Assistant_R26_0000003978?utm_source=zapply) |
 | **Cisco** | M&A Integration Project Manager | RTP North Carolina US | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/M-A-Integration-Project-Manager_2030913?utm_source=zapply) |
 | **Tesla** | Associate Service Manager | UPLAND, CA, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291895?utm_source=zapply) |
 | **Tesla** | Parts Advisor | New Braunfels, TX, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291889?utm_source=zapply) |
