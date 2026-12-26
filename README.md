@@ -115,7 +115,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Hologic** | Co-op, Software Engineer | Marlborough, MA, United States | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957?utm_source=zapply) |
 | **Amentum** | Intern - Software Engineer Summer Intern | AL-Huntsville | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117?utm_source=zapply) |
 | **Intuitive** | Computer Vision Software Engineering Intern | Sunnyvale, CA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000168572679?utm_source=zapply) |
-| **Microsoft** | Software Engineering | United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557113347?utm_source=zapply) |
+| **Microsoft** | Software Engineering | United States | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557113347?utm_source=zapply) |
 | **Bosch Group** | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000168532854?utm_source=zapply) |
 | **Motorola Solutions** | Product Owner - Remote | Illinois, US Offsite, More... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Illinois-US-Offsite/Product-Owner---Remote_R71731?utm_source=zapply) |
 | **AeroVironment** | Summer 2027 Software Engineering Intern | Melbourne, FL | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Summer-2027-Software-Engineering-Intern_8550?utm_source=zapply) |
@@ -509,7 +509,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
+| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Eatonville, FL, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291910?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Merritt Island, FL, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291909?utm_source=zapply) |
 | **Tesla** | Internship, Service Technician Trainee (Winter 2027) | Delray Beach, FL, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291908?utm_source=zapply) |
@@ -620,7 +620,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
 | **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170?utm_source=zapply) |
 | **Tesla** | Associate Service Manager | UPLAND, CA, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291895?utm_source=zapply) |
 | **Tesla** | Parts Advisor | New Braunfels, TX, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291889?utm_source=zapply) |
