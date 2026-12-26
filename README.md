@@ -620,8 +620,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
-| **AMETEK** | Rosemead Engineer I CA 91770 | Rosemead, US | 55m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ametek.com/job/Rosemead-Engineer-I-CA-91770/1445097100/?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **AMETEK** | Rosemead Engineer I CA 91770 | Rosemead, US | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ametek.com/job/Rosemead-Engineer-I-CA-91770/1445097100/?utm_source=zapply) |
 | **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170?utm_source=zapply) |
 | **Brown & Brown Insurance** | Assistant Broker | Morristown, NJ, USA | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Morristown-NJ-USA/Assistant-Broker_R26_0000004222-1?utm_source=zapply) |
 | **Brown & Brown Insurance** | Employee Benefits Producer | Maitland, FL, USA | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Maitland-FL-USA/Employee-Benefits-Producer_R26_0000003335?utm_source=zapply) |
