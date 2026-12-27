@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Allstate** | Digital Product Manager (End User Compute) | Remote | 49m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
+| **Allstate** | Digital Product Manager (End User Compute) | Remote | 53m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
 | **BAE Systems** | Network Engineer_Voice & Video | Sterling, Virginia | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131259BR/Network-Engineer-Voice-Video?utm_source=zapply) |
 | **BAE Systems** | System Administrator (After Hours) | Washington, District Of Columbia | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129617BR/System-Administrator-After-Hours?utm_source=zapply) |
@@ -406,7 +406,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
+| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
 | **Tesla** | Mobile Service Technician, Franklin Township | Indianapolis, IN, United States | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291337?utm_source=zapply) |
 | **Tesla** | Service Technician | Bernalillo, NM, United States | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291311?utm_source=zapply) |
 | **Tesla** | Engineering Technician, Sensors | PALO ALTO, CA, United States | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291301?utm_source=zapply) |
@@ -478,7 +478,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | Logistics/Property Manager | Vandenberg AFB, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996476923712?utm_source=zapply) |
 | **Perplexity** | Commercial Account Executive | Austin | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Perplexity/bc417600-17a8-4af7-b8e7-c7f8316a10d4?utm_source=zapply) |
 | **Perplexity** | Commercial Account Executive | New York City | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Perplexity/073ac241-0218-40c6-a250-bb03394236e5?utm_source=zapply) |
-| **Mixpanel** | Account Executive | Remote, US (Remote) | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mixpanel/jobs/8511741?utm_source=zapply) |
+| **Mixpanel** | Account Executive | Remote, US (Remote) | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mixpanel/jobs/8511741?utm_source=zapply) |
 | **Mixpanel** | Account Executive | New York City, US (Remote) | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mixpanel/jobs/8511739?utm_source=zapply) |
 | **Mixpanel** | Account Executive | San Francisco, US (Remote) | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/mixpanel/jobs/8511737?utm_source=zapply) |
 | **LLNL** | Mission Partner Sites IT Operations Associate  - ACTIVE SECURITY CLEARANCE REQUIRED | Livermore, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017609516?utm_source=zapply) |
@@ -517,10 +517,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **NCR Voyix** | Support Agent L1 - US Postal Support | MARYLAND VIRTUAL, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ncr.wd1.myworkdayjobs.com/ext_us/job/MARYLAND-VIRTUAL-USA/Support-Agent-L1---US-Postal-Support_R0159312?utm_source=zapply) |
-| **NCR Voyix** | Support Agent L1 - US Postal Support | MARYLAND VIRTUAL, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ncr.wd1.myworkdayjobs.com/ext_us/job/MARYLAND-VIRTUAL-USA/Support-Agent-L1---US-Postal-Support_R0159313?utm_source=zapply) |
-| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
-| **Apple** | US - Specialist | United States | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **NCR Voyix** | Support Agent L1 - US Postal Support | MARYLAND VIRTUAL, USA | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ncr.wd1.myworkdayjobs.com/ext_us/job/MARYLAND-VIRTUAL-USA/Support-Agent-L1---US-Postal-Support_R0159312?utm_source=zapply) |
+| **NCR Voyix** | Support Agent L1 - US Postal Support | MARYLAND VIRTUAL, USA | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ncr.wd1.myworkdayjobs.com/ext_us/job/MARYLAND-VIRTUAL-USA/Support-Agent-L1---US-Postal-Support_R0159313?utm_source=zapply) |
+| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Property Maintenance Specialist I - Custodial (Third Shift) | Washington - Pullman | First seen 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Property-Maintenance-Specialist-II_2026-24342?utm_source=zapply) |
 | **Dyna Robotics** | People Ops Specialist | Redwood City, CA | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/dyna-robotics/82eaa835-7562-4abb-854c-58d584b14e5e?utm_source=zapply) |
 | **Tesla** | Supplier Quality Assurance (Day Shift) | AUSTIN, TX, United States | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293671?utm_source=zapply) |
