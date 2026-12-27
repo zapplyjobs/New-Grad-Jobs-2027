@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Allstate** | Digital Product Manager (End User Compute) | Remote | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
+| **Allstate** | Digital Product Manager (End User Compute) | Remote | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
 | **BAE Systems** | Network Engineer_Voice & Video | Sterling, Virginia | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131259BR/Network-Engineer-Voice-Video?utm_source=zapply) |
 | **BAE Systems** | System Administrator (After Hours) | Washington, District Of Columbia | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129617BR/System-Administrator-After-Hours?utm_source=zapply) |
@@ -296,7 +296,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Quality Engineering Technician, Semi, Powertrain | Sparks, NV, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291086?utm_source=zapply) |
+| **Tesla** | Quality Engineering Technician, Semi, Powertrain | Sparks, NV, United States | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291086?utm_source=zapply) |
 | **Tesla** | Quality Engineering Technician, Teardown | Fremont, CA, United States | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291713?utm_source=zapply) |
 | **BAE Systems** | Entry Level Systems Engineer | San Diego, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129336BR/Entry-Level-Systems-Engineer?utm_source=zapply) |
 | **HPE** | Manufacturing/Industrial Engineer I | Chippewa Falls, Wisconsin,... | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Manufacturing-Industrial-Engineer-I_1213084?utm_source=zapply) |
@@ -407,10 +407,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
-| **Tesla** | Mobile Service Technician, Franklin Township | Indianapolis, IN, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291337?utm_source=zapply) |
-| **Tesla** | Service Technician | Bernalillo, NM, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291311?utm_source=zapply) |
-| **Tesla** | Engineering Technician, Sensors | PALO ALTO, CA, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291301?utm_source=zapply) |
+| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
+| **Tesla** | Mobile Service Technician, Franklin Township | Indianapolis, IN, United States | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291337?utm_source=zapply) |
+| **Tesla** | Service Technician | Bernalillo, NM, United States | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291311?utm_source=zapply) |
+| **Tesla** | Engineering Technician, Sensors | PALO ALTO, CA, United States | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291301?utm_source=zapply) |
 | **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
 | **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
 | **Vertiv** | Test Technician (3rd/Night Shift) | Delaware, OH, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293598?utm_source=zapply) |
@@ -518,14 +518,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
-| **Apple** | US - Specialist | United States | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
 | **Momentive** | Mixing Operator,  2nd Shift | IN Garrett | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://momentive.wd1.myworkdayjobs.com/MC/job/US-IN-Garrett/Mixing-Operator---2nd-Shift_R10197?utm_source=zapply) |
-| **Schweitzer Engineering Laboratories** | Property Maintenance Specialist I - Custodial (Third Shift) | Washington - Pullman | First seen 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Property-Maintenance-Specialist-II_2026-24342?utm_source=zapply) |
+| **Schweitzer Engineering Laboratories** | Property Maintenance Specialist I - Custodial (Third Shift) | Washington - Pullman | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Property-Maintenance-Specialist-II_2026-24342?utm_source=zapply) |
 | **Dyna Robotics** | People Ops Specialist | Redwood City, CA | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/dyna-robotics/82eaa835-7562-4abb-854c-58d584b14e5e?utm_source=zapply) |
-| **Tesla** | Supplier Quality Assurance (Day Shift) | AUSTIN, TX, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293671?utm_source=zapply) |
-| **Tesla** | Seasonal Customer Experience Specialist | San Diego, CA, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291534?utm_source=zapply) |
-| **Tesla** | Material Handler, Energy | Irvine, CA, United States | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291507?utm_source=zapply) |
+| **Tesla** | Supplier Quality Assurance (Day Shift) | AUSTIN, TX, United States | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293671?utm_source=zapply) |
+| **Tesla** | Seasonal Customer Experience Specialist | San Diego, CA, United States | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291534?utm_source=zapply) |
+| **Tesla** | Material Handler, Energy | Irvine, CA, United States | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291507?utm_source=zapply) |
 | **GDIT** | DoS Technical Help Desk | USA TX El Paso | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TX-El-Paso/DoS-Technical-Help-Desk_RQ234586?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Swim Instructor | Washington - Pullman | First seen 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Swim-Instructor_2026-24315?utm_source=zapply) |
 | **PopStroke** | Busser/Runner(I-Drive) | Orlando, FL | First seen 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/popstroke-job-board-1924/jobs/746e19ed-1074-441b-a69a-2e9d892a6b73?utm_source=zapply) |
@@ -598,7 +598,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Blackstone** | BXCI - ICS, Product (Insurance) | New York | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://blackstone.wd1.myworkdayjobs.com/bx_external_site/job/New-York/BXCI---ICS--Product--Insurance-_45609?utm_source=zapply) |
 | **Blackstone** | BXCI ICS Associate | New York | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://blackstone.wd1.myworkdayjobs.com/bx_external_site/job/New-York/BXCI-ICS-Associate_45454?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Assembler (Pullman, WA/Moscow, ID) | Washington Pullman | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Production-Assembler--Pullman--WA---Moscow--ID-_2026-22868-1?utm_source=zapply) |
-| **Harvard University** | Research Assistant I Lab | Boston, MA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017618206?utm_source=zapply) |
+| **Harvard University** | Research Assistant I Lab | Boston, MA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017618206?utm_source=zapply) |
 | **KION Group** | Welder | Salt Lake City, UT, United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Salt-Lake-City-UT-United-States/Welder_JR-0099462-1?utm_source=zapply) |
 | **Conagra Brands** | Associate MRO Buyer | Darien, Wisconsin | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Darien-Wisconsin/Associate-MRO-Buyer_Req-041515?utm_source=zapply) |
 | **Booz Allen Hamilton** | Medical Reviewer | McLean, VA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Medical-Reviewer_R0255961?utm_source=zapply) |
