@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Allstate** | Digital Product Manager (End User Compute) | Remote | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
+| **Allstate** | Digital Product Manager (End User Compute) | Remote | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
 | **BAE Systems** | Network Engineer_Voice & Video | Sterling, Virginia | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131259BR/Network-Engineer-Voice-Video?utm_source=zapply) |
 | **BAE Systems** | System Administrator (After Hours) | Washington, District Of Columbia | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129617BR/System-Administrator-After-Hours?utm_source=zapply) |
@@ -342,7 +342,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Second Order Effects** | Mechanical Engineer I | El Segundo, United States | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.gem.com/soeffects/am9icG9zdDqUX_IRmBg_SK-m59mKgyWO?utm_source=zapply) |
 | **AMCA** | Electrical Test Engineer I | El Segundo, CA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Amca/a7e46b04-2d58-4f6d-8e86-236d25d454a0?utm_source=zapply) |
 | **John Deere** | Part-Time Student - Manufacturing Engineering - Waterloo, IA | WATERLOO,Iowa,United States | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://johndeere.eightfold.ai/careers/job/137485110689?utm_source=zapply) |
-| **Voyager Technologies** | Aerospace Systems Engineer I | Littleton, CO | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4547080009?utm_source=zapply) |
+| **Voyager Technologies** | Aerospace Systems Engineer I | Littleton, CO | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4547080009?utm_source=zapply) |
 | **John Deere** | Part Time Student - Manufacturing Engineering - Davenport, IA | DAVENPORT,Iowa,United States | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://johndeere.eightfold.ai/careers/job/137485041478?utm_source=zapply) |
 | **Daimler Truck** | Manufacturing Production Process Engineer I | Byesville, OH US | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Byesville-OH-US/Manufacturing-Production-Process-Engineer-I_DT-20280?utm_source=zapply) |
 | **Leidos** | Junior Systems Engineer – Reliability & Mission Assurance | Huntsville, AL | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Junior-Systems-Engineer---Reliability---Mission-Assurance_R-00199719?utm_source=zapply) |
@@ -408,7 +408,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **HPE** | Mechanical Technician | Chippewa Falls, Wisconsin,... | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Chippewa-Falls-Wisconsin-United-States-of-America/Mechanical-Technician_1219629-1?utm_source=zapply) |
+| **HPE** | Mechanical Technician | Chippewa Falls, Wisconsin,... | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Chippewa-Falls-Wisconsin-United-States-of-America/Mechanical-Technician_1219629-1?utm_source=zapply) |
 | **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
 | **Tesla** | Mobile Service Technician, Franklin Township | Indianapolis, IN, United States | First seen 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291337?utm_source=zapply) |
 | **Tesla** | Service Technician | Bernalillo, NM, United States | First seen 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291311?utm_source=zapply) |
@@ -519,8 +519,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
-| **The Travelers Companies** | EPL & D&O Liability Associate Claim Counsel | FL Tampa | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://travelers.wd5.myworkdayjobs.com/External/job/FL---Tampa/EPL---D-O-Liability-Associated-Claim-Counsel_R-54280-1?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **The Travelers Companies** | EPL & D&O Liability Associate Claim Counsel | FL Tampa | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://travelers.wd5.myworkdayjobs.com/External/job/FL---Tampa/EPL---D-O-Liability-Associated-Claim-Counsel_R-54280-1?utm_source=zapply) |
 | **Home Depot** | Specialty Assistant Store Manager in Training | CENTRAL ISLIP NY STORE | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/CENTRAL-ISLIP-NY-STORE---6955/Specialty-Assistant-Store-Manager-in-Training_Req201941?utm_source=zapply) |
 | **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
 | **PopStroke** | Sushi Chef de Partie(I-Drive) | Orlando, FL | First seen 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/popstroke-job-board-1924/jobs/6568d7b5-282c-469a-a1c1-dfc6f15a519d?utm_source=zapply) |
