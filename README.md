@@ -296,7 +296,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Quality Engineering Technician, Semi, Powertrain | Sparks, NV, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291086?utm_source=zapply) |
+| **Tesla** | Quality Engineering Technician, Semi, Powertrain | Sparks, NV, United States | First seen 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291086?utm_source=zapply) |
 | **Tesla** | Quality Engineering Technician, Teardown | Fremont, CA, United States | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291713?utm_source=zapply) |
 | **BAE Systems** | Entry Level Systems Engineer | San Diego, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129336BR/Entry-Level-Systems-Engineer?utm_source=zapply) |
 | **Tesla** | Quality Engineering Technician, Model Y, Exteriors | AUSTIN, TX, United States | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292375?utm_source=zapply) |
@@ -407,10 +407,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
-| **Tesla** | Mobile Service Technician, Franklin Township | Indianapolis, IN, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291337?utm_source=zapply) |
-| **Tesla** | Service Technician | Bernalillo, NM, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291311?utm_source=zapply) |
-| **Tesla** | Engineering Technician, Sensors | PALO ALTO, CA, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291301?utm_source=zapply) |
+| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
+| **Tesla** | Mobile Service Technician, Franklin Township | Indianapolis, IN, United States | First seen 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291337?utm_source=zapply) |
+| **Tesla** | Service Technician | Bernalillo, NM, United States | First seen 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291311?utm_source=zapply) |
+| **Tesla** | Engineering Technician, Sensors | PALO ALTO, CA, United States | First seen 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291301?utm_source=zapply) |
 | **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
 | **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
 | **Vertiv** | Test Technician (3rd/Night Shift) | Delaware, OH, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293598?utm_source=zapply) |
@@ -518,14 +518,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
-| **Apple** | US - Specialist | United States | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
 | **Parsons** | Construction Manager | CO, Colorado Springs, R187951 | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---CO-Colorado-Springs/Construction-Manager_R187951?utm_source=zapply) |
-| **Schweitzer Engineering Laboratories** | Property Maintenance Specialist I - Custodial (Third Shift) | Washington - Pullman | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Property-Maintenance-Specialist-II_2026-24342?utm_source=zapply) |
+| **Schweitzer Engineering Laboratories** | Property Maintenance Specialist I - Custodial (Third Shift) | Washington - Pullman | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Property-Maintenance-Specialist-II_2026-24342?utm_source=zapply) |
 | **Dyna Robotics** | People Ops Specialist | Redwood City, CA | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/dyna-robotics/82eaa835-7562-4abb-854c-58d584b14e5e?utm_source=zapply) |
-| **Tesla** | Supplier Quality Assurance (Day Shift) | AUSTIN, TX, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293671?utm_source=zapply) |
-| **Tesla** | Seasonal Customer Experience Specialist | San Diego, CA, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291534?utm_source=zapply) |
-| **Tesla** | Material Handler, Energy | Irvine, CA, United States | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291507?utm_source=zapply) |
+| **Tesla** | Supplier Quality Assurance (Day Shift) | AUSTIN, TX, United States | First seen 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293671?utm_source=zapply) |
+| **Tesla** | Seasonal Customer Experience Specialist | San Diego, CA, United States | First seen 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291534?utm_source=zapply) |
+| **Tesla** | Material Handler, Energy | Irvine, CA, United States | First seen 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291507?utm_source=zapply) |
 | **Kohl's** | Early Talent - 2027 - D63 San Francisco Bay- Store Leadership Trainee | Campbell, California | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.kohls.com/job/R508936/Early-Talent-2027-D63-San-Francisco-Bay-Store-Leadership-Trainee?utm_source=zapply) |
 | **Kohl's** | Early Talent - 2027 - D41 Boston Albany - Store Leadership Trainee | Woburn, Massachusetts | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.kohls.com/job/R508782/Early-Talent-2027-D41-Boston-Albany-Store-Leadership-Trainee?utm_source=zapply) |
 | **Goldman Sachs** | Asset & Wealth Management, Marketing, Digital Experience Designer, Associate - New York - 2027 | New York, NY, United States | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/180433?utm_source=zapply) |
