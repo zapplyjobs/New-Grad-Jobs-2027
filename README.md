@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Allstate** | Digital Product Manager (End User Compute) | Remote | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
-| **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
+| **Allstate** | Digital Product Manager (End User Compute) | Remote | 45m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
+| **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
 | **BAE Systems** | Network Engineer_Voice & Video | Sterling, Virginia | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131259BR/Network-Engineer-Voice-Video?utm_source=zapply) |
 | **BAE Systems** | System Administrator (After Hours) | Washington, District Of Columbia | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129617BR/System-Administrator-After-Hours?utm_source=zapply) |
 | **HPE** | Software Engineer I | Sunnyvale, California, United... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2?utm_source=zapply) |
@@ -407,9 +407,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
-| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
-| **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
+| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
+| **Brown & Brown Insurance** | Sales Associate | Ft. Lauderdale, FL, USA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Ft-Lauderdale-FL-USA/Sales-Associate_R26_0000003698?utm_source=zapply) |
+| **Stanley Black & Decker** | Maintenance Technician | Hayward, CA, United States | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Hayward-CA-United-States/Field-Service-Technician_REQ-1000051442?utm_source=zapply) |
 | **Tesla** | Mobile Service Technician, Franklin Township | Indianapolis, IN, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291337?utm_source=zapply) |
 | **Tesla** | Service Technician | Bernalillo, NM, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291311?utm_source=zapply) |
 | **Tesla** | Engineering Technician, Sensors | PALO ALTO, CA, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291301?utm_source=zapply) |
@@ -518,12 +518,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Momentive** | Mixing Operator,  2nd Shift | IN Garrett | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://momentive.wd1.myworkdayjobs.com/MC/job/US-IN-Garrett/Mixing-Operator---2nd-Shift_R10197?utm_source=zapply) |
-| **Apple** | US - Specialist | United States | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Momentive** | Mixing Operator,  2nd Shift | IN Garrett | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://momentive.wd1.myworkdayjobs.com/MC/job/US-IN-Garrett/Mixing-Operator---2nd-Shift_R10197?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
 | **Torch Technologies** | Scheduler | Eglin AFB, FL | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://starfish.wd501.myworkdayjobs.com/Careers/job/Eglin-AFB-FL/Scheduler_R2120?utm_source=zapply) |
 | **Broadridge** | Physical Security Console Operator - Day Shift (Onsite) | El Dorado Hills, CA | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://broadridge.wd5.myworkdayjobs.com/Careers/job/El-Dorado-Hills-CA/Physical-Security-Console-Operator---Day-Shift--Onsite-_JR1087279-5?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Property Maintenance Specialist I - Custodial (Third Shift) | Washington - Pullman | First seen 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Property-Maintenance-Specialist-II_2026-24342?utm_source=zapply) |
-| **Dyna Robotics** | People Ops Specialist | Redwood City, CA | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/dyna-robotics/82eaa835-7562-4abb-854c-58d584b14e5e?utm_source=zapply) |
+| **Dyna Robotics** | People Ops Specialist | Redwood City, CA | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/dyna-robotics/82eaa835-7562-4abb-854c-58d584b14e5e?utm_source=zapply) |
 | **Tesla** | Supplier Quality Assurance (Day Shift) | AUSTIN, TX, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293671?utm_source=zapply) |
 | **Tesla** | Seasonal Customer Experience Specialist | San Diego, CA, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291534?utm_source=zapply) |
 | **Tesla** | Material Handler, Energy | Irvine, CA, United States | First seen 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291507?utm_source=zapply) |
