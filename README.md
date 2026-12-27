@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Allstate** | Digital Product Manager (End User Compute) | Remote | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
+| **Allstate** | Digital Product Manager (End User Compute) | Remote | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
 | **BAE Systems** | Network Engineer_Voice & Video | Sterling, Virginia | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131259BR/Network-Engineer-Voice-Video?utm_source=zapply) |
 | **BAE Systems** | System Administrator (After Hours) | Washington, District Of Columbia | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129617BR/System-Administrator-After-Hours?utm_source=zapply) |
@@ -407,7 +407,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
+| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
 | **Tesla** | Mobile Service Technician, Franklin Township | Indianapolis, IN, United States | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291337?utm_source=zapply) |
 | **Tesla** | Service Technician | Bernalillo, NM, United States | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291311?utm_source=zapply) |
 | **Tesla** | Engineering Technician, Sensors | PALO ALTO, CA, United States | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291301?utm_source=zapply) |
@@ -518,10 +518,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | US - Specialist | United States | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
-| **Parsons** | Construction Manager | CO, Colorado Springs, R187951 | First seen 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---CO-Colorado-Springs/Construction-Manager_R187951?utm_source=zapply) |
-| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 22m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
-| **Schweitzer Engineering Laboratories** | Property Maintenance Specialist I - Custodial (Third Shift) | Washington - Pullman | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Property-Maintenance-Specialist-II_2026-24342?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Parsons** | Construction Manager | CO, Colorado Springs, R187951 | First seen 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---CO-Colorado-Springs/Construction-Manager_R187951?utm_source=zapply) |
+| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
+| **Schweitzer Engineering Laboratories** | Property Maintenance Specialist I - Custodial (Third Shift) | Washington - Pullman | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Property-Maintenance-Specialist-II_2026-24342?utm_source=zapply) |
 | **Dyna Robotics** | People Ops Specialist | Redwood City, CA | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/dyna-robotics/82eaa835-7562-4abb-854c-58d584b14e5e?utm_source=zapply) |
 | **Tesla** | Supplier Quality Assurance (Day Shift) | AUSTIN, TX, United States | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293671?utm_source=zapply) |
 | **Tesla** | Seasonal Customer Experience Specialist | San Diego, CA, United States | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291534?utm_source=zapply) |
