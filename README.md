@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Allstate** | Digital Product Manager (End User Compute) | Remote | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
+| **Allstate** | Digital Product Manager (End User Compute) | Remote | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Digital-Product-Manager--End-User-Compute-_R38220?utm_source=zapply) |
 | **Guidehouse** | Software Developers | VA, McLean | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Software-Developers_43164?utm_source=zapply) |
-| **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
+| **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
 | **BAE Systems** | Network Engineer_Voice & Video | Sterling, Virginia | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131259BR/Network-Engineer-Voice-Video?utm_source=zapply) |
 | **BAE Systems** | System Administrator (After Hours) | Washington, District Of Columbia | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129617BR/System-Administrator-After-Hours?utm_source=zapply) |
 | **HPE** | Software Engineer I | Sunnyvale, California, United... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2?utm_source=zapply) |
@@ -405,8 +405,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **HPE** | Mechanical Technician | Chippewa Falls, Wisconsin,... | 5m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Chippewa-Falls-Wisconsin-United-States-of-America/Mechanical-Technician_1219629-1?utm_source=zapply) |
-| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
+| **HPE** | Mechanical Technician | Chippewa Falls, Wisconsin,... | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Chippewa-Falls-Wisconsin-United-States-of-America/Mechanical-Technician_1219629-1?utm_source=zapply) |
+| **Brown & Brown Insurance** | Account Executive | Doral, FL, USA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Doral-FL-USA/Account-Executive_R26_0000001321?utm_source=zapply) |
 | **Tesla** | Quality Technician, Model Y, Drive Unit | AUSTIN, TX, United States | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293369?utm_source=zapply) |
 | **Tesla** | Seasonal Engineering Technician, Fixture & Equipment Assembly, Optimus | Palo Alto, CA, United States | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290787?utm_source=zapply) |
 | **Tesla** | Service Technician | Aurora, CO, United States | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290783?utm_source=zapply) |
@@ -516,11 +516,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Home Depot** | Specialty Assistant Store Manager in Training | CENTRAL ISLIP NY STORE | 5m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/CENTRAL-ISLIP-NY-STORE---6955/Specialty-Assistant-Store-Manager-in-Training_Req201941?utm_source=zapply) |
-| **The Travelers Companies** | EPL & D&O Liability Associate Claim Counsel | FL Tampa | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://travelers.wd5.myworkdayjobs.com/External/job/FL---Tampa/EPL---D-O-Liability-Associated-Claim-Counsel_R-54280-1?utm_source=zapply) |
-| **JLL** | Specialist, Data Center Operations | Colorado City, TX | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
-| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
-| **Apple** | US - Specialist | United States | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
+| **Home Depot** | Specialty Assistant Store Manager in Training | CENTRAL ISLIP NY STORE | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/CENTRAL-ISLIP-NY-STORE---6955/Specialty-Assistant-Store-Manager-in-Training_Req201941?utm_source=zapply) |
+| **The Travelers Companies** | EPL & D&O Liability Associate Claim Counsel | FL Tampa | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://travelers.wd5.myworkdayjobs.com/External/job/FL---Tampa/EPL---D-O-Liability-Associated-Claim-Counsel_R-54280-1?utm_source=zapply) |
+| **JLL** | Specialist, Data Center Operations | Colorado City, TX | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
+| **Brown & Brown Insurance** | Commercial Lines Producer | Phoenix, AZ, USA | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Phoenix-AZ-USA/Commercial-Lines-Producer_R26_0000001486?utm_source=zapply) |
+| **Apple** | US - Specialist | United States | 18m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/114438158/us-specialist?utm_source=zapply) |
 | **Tesla** | Technical Program Manager, Tabless | Fremont, CA, United States | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290796?utm_source=zapply) |
 | **Tesla** | Parts Advisor (Day Shift) | Columbus, OH, United States | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290790?utm_source=zapply) |
 | **Tesla** | Paint Prepper (Night Shift) | Fort Lauderdale, FL, United States | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/290765?utm_source=zapply) |
